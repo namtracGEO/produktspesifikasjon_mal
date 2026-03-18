@@ -1,7 +1,7 @@
-metadataId: 041f1e6e-bdbc-4091-b48f-8a5990f3cc5b
+metadataId: 999386cb-926e-45b5-9a1b-f71022747486
 output_directory: produktspesifikasjon
-product_slug: admenheter
-updated: 2025-01-01
+product_slug: vannstandsdata
+updated: 2026-03-18
 # 
 #ogc_feature_api: https://kos-pygeoapi.atkv3-dev.kartverket.cloud/collections
 #xmi_url: https://sosi.geonorge.no/svn/SOSI/SOSI Del 3/Statens kartverk/Havnedata_testing.xml
