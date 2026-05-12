@@ -1,0 +1,26 @@
+metadataId: 7fd4a1f7-be17-4dcb-8a16-df891dd0be9c
+output_directory: produktspesifikasjon
+product_slug: dybdedatadekning
+updated: 2026-05-12
+# 
+#ogc_feature_api: https://hybasapi.atgcp1-prod.kartverket.cloud/
+#xmi_url: https://sosi.geonorge.no/svn/SOSI/SOSI Del 3/Statens kartverk/Havnedata_testing.xml
+#include_only_features:
+#  - Uttak
+#
+ scopes: 
+   - name: Datamodell for dybdedata dekning
+     url: https://hybasapi.atgcp1-prod.kartverket.cloud/
+     generator: ogc_feature_api
+     description: Datamodellen brukes for å visualisere dekningsgrad for dybdedata i norske havområder
+#   - name: innsynstjeneste
+#     url: https://plandata.ft.dibk.no/services/planleggingigangsatt/collections
+#     generator: ogc_feature_api
+#     description: Tjeneste for innsyn i planområder som er varslet for planlegging igangsatt.
+#   - name: bergrettigheter
+#     url: https://dirmin.no/kart/server/wfs3/
+#     generator: ogc_feature_api  
+#     description: Tjeneste for innsyn i bergrettigheter.
+#     include_only_features:
+#       - Undersoekelsesrett
+#       - Utvinningsrett
