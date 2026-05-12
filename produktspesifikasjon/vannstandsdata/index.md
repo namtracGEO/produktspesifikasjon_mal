@@ -7,64 +7,17 @@ logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_lite
 
 # Produktspesifikasjon: Vannstandsdata og vannstandsinformasjon
 
-## Generelt om spesifikasjonen
-
-
-### Unik identifisering
-
-999386cb-926e-45b5-9a1b-f71022747486
-
-#### Fullstendig navn
-
-Vannstandsdata og vannstandsinformasjon
-
-#### Versjon
-
-2022-08-04
-
-### Referansedato
-
-2022-08-04
-
-### Ansvarlig organisasjon
-
-Kartverket
-
-### Språk
-
-nor
-
-### Hovedtema
-
-vannstand, tidevann, havnivå, flo og fjære, tidevannstabell, landheving, vannstandsvarsel, referansenivå, ekstremverdi, stormflo, Norskekysten, Svalbard
-
-### Temakategori
-
-Kyst og sjø
-
-### Sammendrag
-
-Vannstandsdata består av måleserier og bearbeidede tidsserier, samt data og informasjon basert på analyser av disse. Datasettet inkluderer en modell som gir estimerte data tilpasset til nesten alle steder lang kysten. Modeller for landheving og fremskrivinger av havnivå inngår også i datasettet.
+*Vannstandsdata består av måleserier og bearbeidede tidsserier, samt data og informasjon basert på analyser av disse. Datasettet inkluderer en modell som gir estimerte data tilpasset til nesten alle steder lang kysten. Modeller for landheving og fremskrivinger av havnivå inngår også i datasettet.
 
 Tilgjengelige tidsserier for et sted er vannstand, vannstandsvarsel (i samarbeid med Meteorologisk institutt), tidevannsprediksjoner og -tabeller, måndlige og årlige minimum, maksimum og gjennomsnittsverdier, og ulike fremskrivinger av fremtidig havnivåendring basert på ulike utslippsscenarioer fra IPCC.
 
 Datasettet inneholder vertikale referansenivåer som middelvann, sjøkartnull og NN2000, ulike tidevannsnivåer, returnivåer for ekstrem vannstand (stormflo), og anbefalte nivåer for planlegging og bygging i kystsonen. Videre finnes også tall for landheving og harmoniske konstituenter for beregning av tidevann.
 
-Ved posisjonssøk i API-et for vannstand får man modellerte data best tilpasset dette stedet, se opplag for Vannstand API for mer om dette. Bare ved søk på en stasjon (eller en posisjon med en permanent vannstandsmåler) får man data som er observert på dette stedet. API-et gir per nå bare bearbeidede tidsserier for de permanente vannstandsmålerne. Rådata og tidsserier fra de mange hundre andre målestedene kan fåes på forespørsel.
+Ved posisjonssøk i API-et for vannstand får man modellerte data best tilpasset dette stedet, se opplag for Vannstand API for mer om dette. Bare ved søk på en stasjon (eller en posisjon med en permanent vannstandsmåler) får man data som er observert på dette stedet. API-et gir per nå bare bearbeidede tidsserier for de permanente vannstandsmålerne. Rådata og tidsserier fra de mange hundre andre målestedene kan fåes på forespørsel.*
 
-### Formål
+**Nøkkelord:** vannstand, tidevann, havnivå, flo og fjære, tidevannstabell, landheving, vannstandsvarsel, referansenivå, ekstremverdi, stormflo, Norskekysten, Svalbard
 
-Planlegging, beredskap, forskning
-
-### Bruksområde
-
-Tidsserier til analyser, forskning
-
-### Romlig representasjonstype
-
-Teksttabell
-
-### Utstrekning
+**Emnekategorier:** Kyst og sjø
 
 **Geografisk utstrekning**:
 
@@ -79,51 +32,66 @@ Teksttabell
   - **Fra**: 2022-08-04
   - **Til**: 2022-08-04
 
-### Begrensninger
+## Om spesifikasjonen
 
-**Juridiske begrensninger**:
 
-- **Tilgangsbegrensninger**: Åpne data
-- **Bruksbegrensninger**: Lisens
-- **Lisens**: No conditions apply to access and use
-- **Lisenslenke**: <http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply>
+> **Denne versjonen av produktspesifikasjonen:** <br>
+> **Opprettet dato:** 2022-08-04<br>
+> **Endret dato:** 2022-08-04<br>
+> **Språk:** nor<br>
+> **Kontaktinformasjon:** Kartverket, [tidevann@kartverket.no](mailto:tidevann@kartverket.no)
 
-## Spesifikasjonsomfang
+## Om produktet Vannstandsdata og vannstandsinformasjon
 
-- **Omfang**:
 
-  - **Identifikasjon**: hele datasettet
-  - **Nivå**: dataset
-  - **Utstrekning**: - **Beskrivelse**: National
+> **Romlig representasjonstype:** Teksttabell<br>
+> **Unik identifikator:** 999386cb-926e-45b5-9a1b-f71022747486<br>
+> **Kontaktinformasjon:** Kartverket, [tidevann@kartverket.no](mailto:tidevann@kartverket.no)
+>
+> **Romlig oppløsning:**
+>
+>
+>
+> **Begrensninger:**
+>
+> **Juridiske begrensninger**:
+>
+> - **Tilgangsbegrensninger**: Åpne data
+> - **Bruksbegrensninger**: Lisens
+> - **Lisens**: No conditions apply to access and use
+> - **Lisenslenke**: <http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply>
 
-## Innhold og struktur
+### Formål
 
-**Beskrivelse**: Tidsserier til analyser, forskning
+Planlegging, beredskap, forskning
 
-## Kvalitet
+### Bruksområde
+
+Tidsserier til analyser, forskning
+
+## Omfang
+
+### Hele datasettet
+
+**Nivå**: dataset
+
+**Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
+
+## Datakvalitet
 
 **Nivå**: dataset
 
 
 
-
-
-## Datavedlikehold
+## Vedlikehold
 
 **Vedlikeholdsfrekvens**: Kontinuerlig
 
 ## Leveranse
 
-- **Leveranse**:
-
-  - **Leveransemedium**:
-    - **Medienavn**: Webside
-    - **Leveransetjeneste**:
-      - **Tjenesteendepunkt**: <https://kartverket.no/til-sjos/se-havniva>
-      - **Tjenesteegenskap**:
-        - **type**: Webside
-        - **Verdi**: WWW:LINK-1.0-http--link
-  - **Leveranseformat**: - **Formatnavn**: Tekstfil
+| Tjeneste | Endepunkt | Type | Format | Leveranseenheter |
+| --- | --- | --- | --- | --- |
+| Webside | [Lenke](https://kartverket.no/til-sjos/se-havniva) | WWW:LINK-1.0-http--link | Tekstfil |  |
 
 ## Metadata
 
@@ -149,19 +117,3 @@ Teksttabell
 - **koderom**: <https://kartkatalog.geonorge.no/metadata/>
 - **Metadatalenke**: <https://kartkatalog.geonorge.no/metadata/999386cb-926e-45b5-9a1b-f71022747486>
 
-**Lenker**:
-
-- **lenke**: <https://www.geonorge.no/geonetwork/srv/nor/csw?service=CSW&request=GetRecordById&version=2.0.2&outputSchema=http://www.isotc211.org/2005/gmd&elementSetName=full&id=999386cb-926e-45b5-9a1b-f71022747486>
-  **relasjon**: describedby
-  **type**: application/xml
-  **tittel**: Metadata (ISO 19139)
-
-- **lenke**: <https://kartverket.no/api-og-data/tidevann-og-vannstandsdata>
-  **relasjon**: about
-  **type**: text/html
-  **tittel**: Produktside
-
-- **lenke**: <https://kartverket.no/til-sjos/se-havniva>
-  **relasjon**: enclosure
-  **type**: text/html
-  **tittel**: Nedlasting

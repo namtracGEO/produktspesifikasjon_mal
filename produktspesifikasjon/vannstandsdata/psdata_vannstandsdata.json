@@ -1,5 +1,7 @@
 {
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
   "title": "Vannstandsdata og vannstandsinformasjon",
+  "format": "text/html",
   "date": {
     "creation": "2022-08-04",
     "revision": "2022-08-04"
@@ -90,17 +92,12 @@
   "scopeSection": [
     {
       "specificationScope": {
-        "scopeIdentification": "hele datasettet",
+        "scopeIdentification": "Hele datasettet",
         "level": "dataset",
-        "extent": {
-          "description": "National"
-        }
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
       }
     }
   ],
-  "dataContentAndStructureSection": {
-    "narrativeDescription": "Tidsserier til analyser, forskning"
-  },
   "dataQualitySection": {
     "scope": {
       "level": "dataset"
@@ -146,26 +143,6 @@
       "code": "999386cb-926e-45b5-9a1b-f71022747486",
       "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
       "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/999386cb-926e-45b5-9a1b-f71022747486"
-    },
-    "links": [
-      {
-        "href": "https://www.geonorge.no/geonetwork/srv/nor/csw?service=CSW&request=GetRecordById&version=2.0.2&outputSchema=http://www.isotc211.org/2005/gmd&elementSetName=full&id=999386cb-926e-45b5-9a1b-f71022747486",
-        "rel": "describedby",
-        "type": "application/xml",
-        "title": "Metadata (ISO 19139)"
-      },
-      {
-        "href": "https://kartverket.no/api-og-data/tidevann-og-vannstandsdata",
-        "rel": "about",
-        "type": "text/html",
-        "title": "Produktside"
-      },
-      {
-        "href": "https://kartverket.no/til-sjos/se-havniva",
-        "rel": "enclosure",
-        "type": "text/html",
-        "title": "Nedlasting"
-      }
-    ]
+    }
   }
 }
