@@ -1,0 +1,240 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Dybdedata - dekning",
+  "format": "text/html",
+  "date": {
+    "creation": "2021-11-26",
+    "revision": "2021-11-26"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Matilde Skjæveland Skår",
+    "organizationName": "Kartverket",
+    "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+    "electronicMailAddress": "kundesenter@kartverket.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Dybdedata - dekning",
+    "abstract": "Datasettet viser en oversikt over hvilke norske sjøområder som har blitt dybdekartlagt/sjømålt. Dybdedata er samlet inn over en lang tidsperiode, av ulike aktører og med ulikt utstyr. I egenskapstabellen til datasettet finnes det opplysninger som måleårstall, kartleggingsmetode, dataeier/hvilken aktør som har samlet inn dataene, utstyr, ekkolodd-type, spesifikasjon og oppløsning. \nInnholdet i datasettet er basert på tilgjengelig data hos Kartverket.",
+    "purpose": {
+      "summary": "Formålet med datasettet er å gi en oversikt over innsamlede og tilgjengelige dybdedata.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan benyttes til å få en oversikt over tilgjengelige dybdedata, f.eks. i forbindelse med planlagte aktiviteter i et spesifikt område. Ved hjelp av informasjon tilgjengelig i egenskapstabellen, vil man kunne få et innblikk i kvalitet og egnethet av dybdedata. Nyere data er å anse av best kvalitet, da det har hovedsakelig blitt samlet inn ved bruk av multistråle ekkolodd, mens eldre data er samlet inn med enkeltstråle ekkolodd eller annet eldre utstyr.  \nDatasettet kan også benyttes til kart, presentasjoner, ulike analyser eller som beslutningsgrunnlag."
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 50
+      }
+    },
+    "uniqueId": "https://data.geonorge.no/sosi/dybdedata/dybdedata_dekning_sjomaling",
+    "keyword": [
+      "MAREANO",
+      "batymetri",
+      "dybdedata",
+      "DTM",
+      "Marine grunnkart",
+      "sjømåling",
+      "ekkolodd",
+      "Nordsjøen",
+      "Barentshavet",
+      "Havområde",
+      "Hav",
+      "Norge",
+      "Svalbard",
+      "Høyde",
+      "Norge digitalt",
+      "fellesDatakatalog",
+      "Høydedata"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "No conditions apply to access and use",
+        "licenseUrl": "http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Matilde Skjæveland Skår",
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "pointOfContact"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Kontinuerlig",
+    "extent": {
+      "temporalElement": {
+        "timePeriod": {
+          "beginPosition": "2021-11-26",
+          "endPosition": "2021-11-26"
+        }
+      }
+    },
+    "date": {
+      "creation": "2021-11-26",
+      "publication": "2021-11-26",
+      "revision": "2021-11-26"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell for dybdedata dekning",
+        "level": "dataset",
+        "levelDescription": "Datamodellen brukes for å visualisere dekningsgrad for dybdedata i norske havområder"
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "76"
+      },
+      {
+        "nameOfMeasure": "FAIR",
+        "result": "Prosentvis oppfyllelse av FAIR-prinsipper: 76%"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Kontinuerlig",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "processStep": [
+        {
+          "description": "Datasettet tar utgangspunkt i Kartverkets oversikt over dekning sjømålte områder. Datasettet er delt inn i polygoner, hvor hvert polygon representerer et måleoppdrag (et oppdrag, tokt eller datasett med dybdedata) og viser utstrekningen av sjømålt område. Måleoppdragene er identifisert med en unik og persistent ID, som benyttes som identifikator for det bestemte måleoppdraget/toktet."
+        }
+      ]
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "OGC API-Features",
+          "deliveryService": {
+            "serviceEndpoint": "https://hybasapi.atgcp1-prod.kartverket.cloud/",
+            "serviceProperty": {
+              "type": "OGC API-Features",
+              "value": "OGC:API-Features"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoJSON"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "http://survey.kartverket.no/",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        }
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Dybdedata - dekning WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://survey.kartverket.no/?service=WMS&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "Dybdedata - dekning WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Dybdedata - dekning",
+          "deliveryService": {
+            "serviceEndpoint": "http://survey.kartverket.no/",
+            "serviceProperty": {
+              "type": "Dybdedata - dekning",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "[{}]"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-02-13",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Kartverket",
+      "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+      "electronicMailAddress": "kundesenter@kartverket.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "7fd4a1f7-be17-4dcb-8a16-df891dd0be9c",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/7fd4a1f7-be17-4dcb-8a16-df891dd0be9c"
+    }
+  }
+}
