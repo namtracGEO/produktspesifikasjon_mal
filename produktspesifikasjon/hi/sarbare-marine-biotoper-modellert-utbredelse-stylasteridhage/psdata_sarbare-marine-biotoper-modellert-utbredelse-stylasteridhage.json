@@ -1,0 +1,225 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Sårbare marine biotoper – modellert utbredelse Stylasteridhage",
+  "format": "text/html",
+  "date": {
+    "creation": "2026-04-22",
+    "revision": "2026-06-02"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Genoveva Gonzalez-Mirelis",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Sårbare marine biotoper – modellert utbredelse Stylasteridhage",
+    "abstract": "Modellert utbredelse av sårbare marine biotoper basert på mengdefordeling fra observasjoner på MAREANO tokt og miljødata fra andre kilder. Biotopene er karakterisert av skjøre organismer som lett knuses ved fysisk påvirkning av havbunnen. Kartene viser områder hvor vi kan forvente å finne slike naturtyper basert på resultater fra matematiske modeller, med verdi-enhet n/100m2.\n\nDette datasettet viser den forventede fordelingen av  Stylasterid-hage, «Stylasterid corals on hard bottom» sensu Buhl-Mortensen et al. (2019), type 1; men se også Burgos et al. (2020). Andre navn inkluderer (men er ikke begrenset til): «Hydrocoral gardens». \nDette habitatet er ennå ikke knyttet til noen generisk biotop. Listen over indikatorer som brukes inkluderer alle arter i fam. Stylasteridae, f.eks. Stylaster norvegicus, S. gemmascens. En oppsummering av modellvalideringen er:\n\nOOB R2\tExt. R2\tVECV\tCCC\n0.27\t0.28\t~0\t        ~0",
+    "purpose": {
+      "summary": "Disse datasettene er ment å identifisere områder som trenger målrettet forvaltning eller ytterligere undersøkelser på grunn av forventede høye tettheter av VME-indikatortaksa (mulig VME-tilstedeværelse; Baco et al., 2023).",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Disse datasettene kan brukes til å fremheve områder som kan kreve spesiell forvaltningsoppmerksomhet, eller som berettiger ytterligere datainnsamling på grunn av mulig høy tetthet av VME-indikatorer, dvs. potensiell tilstedeværelse av et VME (Baco et al. 2023). Høy tetthet betyr ikke nødvendigvis høy biomasse – (det kan være mange små individer).\nLaget som viser usikkerhet kan grovt tolkes som et bufferområde rundt forventede hotspots.\n\nBrukeren anbefales å sjekke modellens nøyaktighetsmålinger nøye (se nedenfor). Merk at lav CCC kan oppstå når modellen fanger opp romlige mønstre, men er skjev eller skalert feil i absolutte verdier."
+      }
+    },
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 200
+      }
+    },
+    "supplementalInformation": "Datasettet er basert på videoanalyse og dekker havområder der kartleggingsprogrammet Mareano har samlet inn videomateriale.",
+    "uniqueId": "eb9a33a8-1c0b-4c57-b9a2-8bcfc922e8dc",
+    "keyword": [
+      "Stylasterid",
+      "korall",
+      "coral",
+      "sårbare modellerte biotoper",
+      "habitater",
+      "Mareano"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Genoveva Gonzalez-Mirelis",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "Kjell.bakkeplass@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicDescription": [
+        "Barentshavet",
+        "Norskehavet",
+        "Nordsjøen",
+        "Skagerrak"
+      ]
+    },
+    "date": {
+      "creation": "2026-04-22",
+      "publication": "2026-04-22",
+      "revision": "2026-06-02"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "75"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "A regression model is trained on observed indicator densities (derived from MAREANO video) and environmental predictors (geology, oceanography, bathymetry). All taxa were pulled together prior to modelling such that the model is oblivious of species (taxon) identity. The model predicts indicator density for each grid cell; predictions are reported as the median. When a vulnerable biotope matches a generic biotope, sample-weighting is applied to better reflect that biotope’s distribution. Uncertainty is reported as half the central 68% interval, i.e. (84th percentile − 15.9th percentile)/2 (a heuristic measure of spread around the median that equals one standard deviation only for symmetric predictive distributions).\nFor modelling we used Quantile Regression Forests as applied in Hengl et al. (2018)\nValidation uses both internal and external approaches. Internal validation reports out‑of‑bag R². External validation uses a spatially aware, balanced split of the data (training set = 25% of observations) and reports R², variance explained by cross‑validation (VECV), and the concordance correlation coefficient (CCC). R² and VECV measure the proportion of explained variation; CCC measures agreement between predicted and observed values by combining precision and accuracy. All metrics range from 0–1 (1 = perfect)."
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/eb9a33a8-1c0b-4c57-b9a2-8bcfc922e8dc",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Egen nedlastningsside",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/web/?2&workspace=mareano_sb",
+            "serviceProperty": {
+              "type": "Egen nedlastningsside",
+              "value": "WWW:DOWNLOAD-1.0-http--download"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "datahjelp@hi.no",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "datahjelp@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "eb9a33a8-1c0b-4c57-b9a2-8bcfc922e8dc",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/eb9a33a8-1c0b-4c57-b9a2-8bcfc922e8dc"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://mareano.no/"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/sårbare-marine-biotoper-modellert-utbredelse"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 172,
+    "formaal": 28,
+    "bruksomraade": 93,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 189,
+    "vedlikehold": 3,
+    "presentasjon": 0,
+    "leveranse": 16,
+    "metadata": 13,
+    "tilleggsinformasjon": 21
+  },
+  "specificationContact": "Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)"
+}
