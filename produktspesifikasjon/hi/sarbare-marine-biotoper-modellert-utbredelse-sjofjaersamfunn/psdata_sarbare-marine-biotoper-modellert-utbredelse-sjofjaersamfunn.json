@@ -1,0 +1,217 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Sårbare marine biotoper – modellert utbredelse Sjøfjærsamfunn",
+  "format": "text/html",
+  "date": {
+    "creation": "2026-05-05",
+    "revision": "2026-06-02"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "datahjelp@hi.no",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "datahjelp@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Sårbare marine biotoper – modellert utbredelse Sjøfjærsamfunn",
+    "abstract": "Modellert utbredelse av sårbare marine biotoper basert på mengdefordeling fra observasjoner på MAREANO tokt og miljødata fra andre kilder. Biotopene er karakterisert av skjøre organismer som lett knuses ved fysisk påvirkning av havbunnen. Kartene viser områder hvor vi kan forvente å finne slike naturtyper basert på resultater fra matematiske modeller. Verdi-enheten er n/100m2.\nDette datasettet viser forventet fordeling av «grunne sjøfjærsamfunn» ifølge Buhl-Mortensen et al. (2023);\nmen se også Burgos et al. (2020). Andre navn inkluderer (men er ikke begrenset til): \"Seapens and Burrowing Megafauna\". Den tilsvarende generiske biotopen er \"Sea pen garden\". Listen over indikatorer som brukes er Funiculina quadrangularis og Kophobelemnon stelliferum.",
+    "purpose": {
+      "summary": "Datasettet viser leveområdene til habitater definert som sårbare og som det bør tas hensyn til i forbindelsen med planlegging av aktiviteter som kan føre til forstyrrelser.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan brukes som et verktøy for marin areal- og miljøplanlegging, sårbarhetsanalyser, habitatskartlegging og i forbindelse med installasjoner på havbunnen og aktiviteter som kan ha påvirkning på havbunnen."
+      }
+    },
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 200
+      }
+    },
+    "supplementalInformation": "Oppsummering av modellvalidering:\n\nOOB R2   Utvidelse R2     VECV    CCC\n0.35         0.36                    0.32     0.59",
+    "uniqueId": "e9d52416-9335-4d22-b44e-ff0cccdf7c7a",
+    "keyword": [
+      "Mareano"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicDescription": [
+        "Norske havområder kartlagt av Mareano"
+      ]
+    },
+    "date": {
+      "creation": "2026-05-05",
+      "publication": "2026-05-05",
+      "revision": "2026-06-02"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "72"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "A regression model is trained on observed indicator densities (derived from MAREANO video) and environmental predictors (geology, oceanography, bathymetry). All taxa were pulled together prior to modelling such that the model is oblivious of species (taxon) identity. The model predicts indicator density for each grid cell; predictions are reported as the median. When a vulnerable biotope matches a generic biotope, sample-weighting is applied to better reflect that biotope’s distribution. Uncertainty is reported as half the central 68% interval, i.e. (84th percentile − 15.9th percentile)/2 (a heuristic measure of spread around the median that equals one standard deviation only for symmetric predictive distributions).\nFor modelling we used Quantile Regression Forests as applied in Hengl et al. (2018)\nValidation uses both internal and external approaches. Internal validation reports out‑of‑bag R². External validation uses a spatially aware, balanced split of the data (training set = 25% of observations) and reports R², variance explained by cross‑validation (VECV), and the concordance correlation coefficient (CCC). R² and VECV measure the proportion of explained variation; CCC measures agreement between predicted and observed values by combining precision and accuracy. All metrics range from 0–1 (1 = perfect)."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/sårbare-marine-biotoper-modellert-utbredelse-glassvampsamfunn"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/e9d52416-9335-4d22-b44e-ff0cccdf7c7a",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge filnedlastning",
+          "deliveryService": {
+            "serviceProperty": {
+              "type": "Geonorge filnedlastning",
+              "value": "GEONORGE:FILEDOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "datahjelp@hi.no",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "datahjelp@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "e9d52416-9335-4d22-b44e-ff0cccdf7c7a",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/e9d52416-9335-4d22-b44e-ff0cccdf7c7a"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://mareano.no/"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/sårbare-marine-biotoper-modellert-utbredelse"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 6,
+    "om_produktet": 136,
+    "formaal": 26,
+    "bruksomraade": 28,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 189,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 15,
+    "metadata": 13,
+    "tilleggsinformasjon": 19
+  },
+  "specificationContact": "Havforskningsinstituttet, [datahjelp@hi.no](mailto:datahjelp@hi.no)"
+}
