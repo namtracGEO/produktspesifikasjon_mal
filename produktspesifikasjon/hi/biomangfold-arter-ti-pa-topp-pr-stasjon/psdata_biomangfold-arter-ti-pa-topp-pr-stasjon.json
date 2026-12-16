@@ -1,0 +1,217 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Biomangfold - Arter - ti på topp (pr stasjon)",
+  "format": "text/html",
+  "date": {
+    "creation": "2021-11-26",
+    "revision": "2021-11-26"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Pål Buhl-Mortensen",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "paal.mortensen@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Biomangfold - Arter - ti på topp (pr stasjon)",
+    "abstract": "Biomangfold - Arter - ti på topp, per stasjon. ”Topp-ti-dominante arter per redskap” som kumulativ antall individ i prosent og kumulativ våtvekt i prosent.",
+    "purpose": {
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Klikkbare georefererte pdf-filer som viser ”Topp-ti-dominante arter per redskap” som kumulativ antall individ i prosent og kumulativ våtvekt i prosent."
+      }
+    },
+    "spatialRepresentationType": "Vektor",
+    "uniqueId": "https://data.geonorge.no/sosi/kyst/biomangfold_arter_toppti",
+    "keyword": [
+      "Mareano",
+      "Biomangfold",
+      "Arter",
+      "Marine arter",
+      "Habitater og biotoper",
+      "Norge digitalt",
+      "fellesDatakatalog",
+      "Natur",
+      "Norge"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Pål Buhl-Mortensen",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "paal.mortensen@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "kjell.bakkeplass@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "kjell.bakkeplass@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "0.0",
+        "eastBoundLongitude": "31.0",
+        "southBoundLatitude": "62.0",
+        "northBoundLatitude": "85.0"
+      },
+      "geographicDescription": [
+        "Norske havområder nord for 62 grader"
+      ]
+    },
+    "date": {
+      "creation": "2021-11-26",
+      "publication": "2021-11-26",
+      "revision": "2021-11-26"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "76"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "Shape"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Biomangfold - Arter - ti på topp (pr stasjon) - WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/topp_10_arter/ows?request=GetCapabilities&service=WMS",
+            "serviceProperty": {
+              "type": "Biomangfold - Arter - ti på topp (pr stasjon) - WMS",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "ESRI Shape"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Topp 10 arter WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://maps.imr.no/geoserver/ows?request=GetCapabilities&service=WMS",
+            "serviceProperty": {
+              "type": "Topp 10 arter WMS",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2025-08-28",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "Kjell Bakkeplass",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "kjell.bakkeplass@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "9cbd7839-33cc-4369-b96f-944805ba316f",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/9cbd7839-33cc-4369-b96f-944805ba316f"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 75,
+    "formaal": 0,
+    "bruksomraade": 20,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 0,
+    "vedlikehold": 4,
+    "presentasjon": 0,
+    "leveranse": 46,
+    "metadata": 14,
+    "tilleggsinformasjon": 2
+  },
+  "specificationContact": "Havforskningsinstituttet, [paal.mortensen@hi.no](mailto:paal.mortensen@hi.no)"
+}
