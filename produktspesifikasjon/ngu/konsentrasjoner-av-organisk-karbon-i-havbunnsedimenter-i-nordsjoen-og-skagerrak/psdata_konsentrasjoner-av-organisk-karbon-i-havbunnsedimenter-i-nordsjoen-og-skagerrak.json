@@ -1,0 +1,601 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Konsentrasjoner av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+  "format": "text/html",
+  "date": {
+    "revision": "2023-05-16"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Markus Diesing",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "markus.diesing@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Konsentrasjoner av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+    "abstract": "Datasettet gir en oversikt over konsentrasjonen av organisk karbon i de øverste ti centimeterne av havbunnsedimenter i Nordsjøen og Skagerrak. Resultatene er kvantitative og er estimert med romlige modelleringsmetoder. Usikkerheten i estimert konsentrasjon presenteres også.",
+    "purpose": {
+      "summary": "Formålet med kartet er å vise forekomster og mengde organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak. Konsentrasjon av organisk karbon angir hvor mye organisk karbon det finnes i et visst sedimentvolum. Konsentrasjonen måles i kilogram per kubikkmeter og gjelder for de øverste ti centimeterne av havbunnsedimenter i det kartlagte området. Usikkerheten viser hvor usikre modellestimatene er. Usikkerhet måles i samme enhet som den estimerte parameteren.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan anvendes som underlag i overordnet areal- og miljøplanlegging, habitatskartlegging, sårbarhetsanalyser, konsekvensutredninger i forbindelse med installasjoner på sjøbunnen osv."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 500
+      }
+    },
+    "supplementalInformation": "Datasettet omfatter predikerte konsentrasjoner av organisk karbon og tilsvarende usikkerhet. Rasterdata, 500m-oppløsning.",
+    "uniqueId": "22fbb6f3-fbb1-49aa-b99f-d679425b7187",
+    "keyword": [
+      "hav",
+      "sjø",
+      "marin",
+      "sediment",
+      "løsmasse",
+      "avsetning",
+      "sedimentasjon",
+      "rate",
+      "prediksjon",
+      "modellering",
+      "geokjemi",
+      "Holocen",
+      "organisk",
+      "karbon",
+      "Havområder",
+      "Mareano",
+      "fellesDatakatalog",
+      "Natur",
+      "Geologi"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Detaljnivået på de ulike data tilsier bruk innenfor kartmålestokken: 1:200 000 til 1:5 000 000"
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Markus Diesing",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "markus.diesing@ngu.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "metadataansvarlig@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave  Lepland",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "aave.lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Ikke planlagt",
+    "extent": {
+      "geographicDescription": [
+        "Nordsjøen",
+        "Skagerrak"
+      ]
+    },
+    "date": {
+      "revision": "2023-05-16"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis dekning i forhold til datasettets utstrekning",
+        "measureDescription": "Datasettets faktiske kartlagte areal i forhold til datasettets spesifiserte utstrekning",
+        "result": "100"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "90"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Ikke planlagt",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Konsentrasjoner av organisk karbon og tilsvarende usikkerhet i estimater er predikert med maskinlæring. Resultatene er kvantitative og er estimert med romlige modelleringsmetoder. Det er brukt ulike datakilder, blant annet fra MAREANO, EMODnet, Bio-ORACLE og vitenskapelige publikasjoner."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/konsentrasjon-av-organisk-karbon-i-havbunnsedimenter-i-nordsjøen-og-skagerrak"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/capabilities/22fbb6f3-fbb1-49aa-b99f-d679425b7187",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0&",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/atom/22fbb6f3-fbb1-49aa-b99f-d679425b7187",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Modellert Havbunnsgeologi WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Modellert Havbunnsgeologi WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Sedimentasjonsrater (gruppelag)",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Sedimentasjonsrater (gruppelag)",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Organisk karbon (OK) - akkumulasjonsrater (gruppelag)",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Organisk karbon (OK) - akkumulasjonsrater (gruppelag)",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Organisk karbon (OK) - konsentrasjoner (gruppelag)",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Organisk karbon (OK) - konsentrasjoner (gruppelag)",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Usikkerhet i konsentrasjoner av OK - Nordsjøen/Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Usikkerhet i konsentrasjoner av OK - Nordsjøen/Skagerrak",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Akkumulasjonsrater for OK - Stavanger kommune",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Akkumulasjonsrater for OK - Stavanger kommune",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Usikkerhet i sedimentasjonsrater - Nordsjøen/Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Usikkerhet i sedimentasjonsrater - Nordsjøen/Skagerrak",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Sedimentasjonsrater - Nordsjøen/Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Sedimentasjonsrater - Nordsjøen/Skagerrak",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Usikkerhet i akkumulasjonsrater for OK - Nordsjøen/Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Usikkerhet i akkumulasjonsrater for OK - Nordsjøen/Skagerrak",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Organisk karbon (OK) - karbonlager (gruppelag)",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Organisk karbon (OK) - karbonlager (gruppelag)",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Organisk karbon - dekningskart i kystsonen",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Organisk karbon - dekningskart i kystsonen",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Karbonlager av labilt OK - Stavanger kommune",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Karbonlager av labilt OK - Stavanger kommune",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Akkumulasjonsrater for OK - Nordsjøen/Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Akkumulasjonsrater for OK - Nordsjøen/Skagerrak",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Karbonlager av OK - Stavanger kommune",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Karbonlager av OK - Stavanger kommune",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Konsentrasjoner av OK - Nordsjøen/Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Konsentrasjoner av OK - Nordsjøen/Skagerrak",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Konsentrasjoner av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0&",
+            "serviceProperty": {
+              "type": "Konsentrasjoner av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "metadataansvarlig@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "22fbb6f3-fbb1-49aa-b99f-d679425b7187",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/22fbb6f3-fbb1-49aa-b99f-d679425b7187"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://doi.org/10.5194/bg-18-2139-2021"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/konsentrasjon-av-organisk-karbon-i-havbunnsedimenter-i-nordsjøen-og-skagerrak"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://doi.org/10.5194/bg-18-2139-2021"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 106,
+    "formaal": 66,
+    "bruksomraade": 20,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 42,
+    "datafangst_og_produksjon": 36,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 284,
+    "metadata": 15,
+    "tilleggsinformasjon": 18
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [markus.diesing@ngu.no](mailto:markus.diesing@ngu.no)"
+}
