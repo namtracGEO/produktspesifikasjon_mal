@@ -4,7 +4,7 @@
 ' default PlantUML 4096px size limit from cropping the diagram.
 scale max 4000*4000
 
-title Dybdedata - dekning - Datamodell for dybdedata dekning - Objekttyper
+title Dybdedata - dekning - Datamodell fra OGC API - Features - Objekttyper
 
 skinparam backgroundColor #F5F5F5
 skinparam shadowing false
@@ -46,7 +46,7 @@ package "Objekttyper" {
     + resolution [0..1] : CharacterString
     + modeled [0..1] : Boolean
     + financier [0..1] : CharacterString
-    + data_quality [0..1] : Integer
+    + data_quality [0..1] : CharacterString
     + target_resolution [0..1] : CharacterString
 
     ..Geometri..
