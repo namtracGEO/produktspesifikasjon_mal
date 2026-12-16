@@ -115,7 +115,7 @@
       },
       {
         "name": "data_quality",
-        "type": "integer",
+        "type": "string",
         "cardinality": "0..1",
         "description": "data_quality"
       },

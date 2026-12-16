@@ -4,9 +4,9 @@
   "format": "text/html",
   "date": {
     "creation": "2021-11-26",
-    "revision": "2021-11-26"
+    "revision": "2026-07-02"
   },
-  "language": "nor",
+  "language": "eng",
   "contact": {
     "individualName": "Matilde Skjæveland Skår",
     "organizationName": "Kartverket",
@@ -16,7 +16,7 @@
   },
   "identificationSection": {
     "title": "Dybdedata - dekning",
-    "abstract": "Datasettet viser en oversikt over hvilke norske sjøområder som har blitt dybdekartlagt/sjømålt. Dybdedata er samlet inn over en lang tidsperiode, av ulike aktører og med ulikt utstyr. I egenskapstabellen til datasettet finnes det opplysninger som måleårstall, kartleggingsmetode, dataeier/hvilken aktør som har samlet inn dataene, utstyr, ekkolodd-type, spesifikasjon og oppløsning. \nInnholdet i datasettet er basert på tilgjengelig data hos Kartverket.",
+    "abstract": "Datasettet viser en oversikt over hvilke norske sjøområder som har blitt dybdekartlagt/sjømålt. Dybdedata er samlet inn over en lang tidsperiode, av ulike aktører og med ulikt utstyr. I egenskapstabellen til datasettet finnes det opplysninger som måleårstall, kartleggingsmetode, dataeier/hvilken aktør som har samlet inn dataene, utstyr, ekkolodd-type, spesifikasjon og oppløsning. \nInnholdet i datasettet er basert på tilgjengelig data hos Kartverket.\n\nKvalitet på data oppgis som en egenskap i egenskapstabellen, med en kategorisering på 1-4, hvor 1 er best kvalitet og 4 er dårligst. Disse er kategorisert etter dybdesensor (i hovedsak ekkoloddtype, men andre dybdesensorer kan forekomme, eks. laser). Kategori 1 er moderne multistråle, kategori 2 er relativt gode data, men inneholder mer støy og hull enn kategori 1. Kategori 3 er eldre multistråle, vanlig før år 2000, og kategori 4 er enkeltstråledata eller andre innsamlingsmetoder med lav kvalitet. \n\nDatasettet har to verdier som beskriver oppløsning: resolution og target_resolution. Resolution viser hvilken oppløsning Kartverket allerede har griddet målingen til, begrenset med søkeradius-metoden. Target-resolution er et automatisk beregnet estimat som viser hvor grovt datasettet maksimalt bør griddes for at kvaliteten skal være tilfredstillende over hele måleoppdraget. Beregningen gjøres ved å analysere punkttettheten i datasettet (binning-metoden) og ta utgangspunkt i de 5 % av områdene som har lavest punkttetthet. Verdien gir dermed en konservativ og helhetlig anbefalt grid-oppløsning for hele datasettet.",
     "purpose": {
       "summary": "Formålet med datasettet er å gi en oversikt over innsamlede og tilgjengelige dybdedata.",
       "useCase": {
@@ -43,12 +43,6 @@
       "Marine grunnkart",
       "sjømåling",
       "ekkolodd",
-      "Nordsjøen",
-      "Barentshavet",
-      "Havområde",
-      "Hav",
-      "Norge",
-      "Svalbard",
       "Høyde",
       "Norge digitalt",
       "fellesDatakatalog",
@@ -58,8 +52,8 @@
       "legalConstraints": {
         "accessConstraints": "Åpne data",
         "useConstraints": "Lisens",
-        "license": "No conditions apply to access and use",
-        "licenseUrl": "http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply"
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
       },
       "securityConstraints": {
         "classification": "Ugradert"
@@ -73,6 +67,7 @@
         "role": "owner"
       },
       {
+        "individualName": "Matilde Skjæveland Skår",
         "organizationName": "Kartverket",
         "electronicMailAddress": "kundesenter@kartverket.no",
         "role": "pointOfContact"
@@ -85,19 +80,26 @@
     ],
     "maintenance": "Kontinuerlig",
     "extent": {
-      "temporalElement": {
-        "timePeriod": {
-          "beginPosition": "2021-11-26",
-          "endPosition": "2021-11-26"
-        }
-      }
+      "geographicDescription": [
+        "Nordsjøen",
+        "Barentshavet",
+        "Havområde",
+        "Hav",
+        "Sjømåling",
+        "MAREANO",
+        "Norge",
+        "Svalbard",
+        "Dybdedata",
+        "Batymetri",
+        "Marine grunnkart"
+      ]
     },
     "date": {
       "creation": "2021-11-26",
       "publication": "2021-11-26",
-      "revision": "2021-11-26"
+      "revision": "2026-07-02"
     },
-    "language": "nor"
+    "language": "eng"
   },
   "scopeSection": [
     {
@@ -109,9 +111,15 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Datamodell for dybdedata dekning",
+        "scopeIdentification": "Datamodell fra OGC API - Features",
         "level": "dataset",
-        "levelDescription": "Datamodellen brukes for å visualisere dekningsgrad for dybdedata i norske havområder"
+        "levelDescription": "OGC API-Features fra Kartverket"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell fra UML dybdedata-1.0",
+        "level": "dataset"
       }
     }
   ],
@@ -121,13 +129,14 @@
     },
     "report": [
       {
-        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
-        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
-        "result": "76"
+        "nameOfMeasure": "Prosentvis dekning i forhold til datasettets utstrekning",
+        "measureDescription": "Datasettets faktiske kartlagte areal i forhold til datasettets spesifiserte utstrekning",
+        "result": "45"
       },
       {
-        "nameOfMeasure": "FAIR",
-        "result": "Prosentvis oppfyllelse av FAIR-prinsipper: 76%"
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "77"
       }
     ]
   },
@@ -137,17 +146,14 @@
   },
   "dataCaptureAndProductionSection": {
     "DataAcquisitionAndProcessing": {
-      "processStep": [
-        {
-          "description": "Datasettet tar utgangspunkt i Kartverkets oversikt over dekning sjømålte områder. Datasettet er delt inn i polygoner, hvor hvert polygon representerer et måleoppdrag (et oppdrag, tokt eller datasett med dybdedata) og viser utstrekningen av sjømålt område. Måleoppdragene er identifisert med en unik og persistent ID, som benyttes som identifikator for det bestemte måleoppdraget/toktet."
-        }
-      ]
+      "dataCaptureStatement": "Datasettet tar utgangspunkt i Kartverkets oversikt over dekning sjømålte områder. Datasettet er delt inn i polygoner, hvor hvert polygon representerer et måleoppdrag (et oppdrag, tokt eller datasett med dybdedata) og viser utstrekningen av sjømålt område. Måleoppdragene er identifisert med en unik og persistent ID, som benyttes som identifikator for det bestemte måleoppdraget/toktet."
     }
   },
   "deliverySection": [
     {
       "delivery": {
         "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
           "deliveryMediumName": "OGC API-Features",
           "deliveryService": {
             "serviceEndpoint": "https://hybasapi.atgcp1-prod.kartverket.cloud/",
@@ -167,9 +173,10 @@
     {
       "delivery": {
         "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
           "deliveryMediumName": "WMS-tjeneste",
           "deliveryService": {
-            "serviceEndpoint": "http://survey.kartverket.no/",
+            "serviceEndpoint": "https://survey.kartverket.no/?service=WMS&request=GetCapabilities",
             "serviceProperty": {
               "type": "WMS-tjeneste",
               "value": "OGC:WMS"
@@ -203,7 +210,7 @@
         "deliveryMedium": {
           "deliveryMediumName": "Dybdedata - dekning",
           "deliveryService": {
-            "serviceEndpoint": "http://survey.kartverket.no/",
+            "serviceEndpoint": "https://survey.kartverket.no/?service=WMS&request=GetCapabilities",
             "serviceProperty": {
               "type": "Dybdedata - dekning",
               "value": "WMS-tjeneste"
@@ -217,15 +224,54 @@
         ],
         "deliveryScope": "Tjeneste"
       }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: datamodell-fra-ogc-api-features",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_mal/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: datamodell-fra-uml-dybdedata-1-0",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_mal/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell-fra-uml-dybdedata-1-0/datamodell-fra-uml-dybdedata-1-0.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
     }
   ],
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-02-13",
+    "metadataDate": "2026-07-02",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
+      "individualName": "Matilde Skjæveland Skår",
       "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
       "electronicMailAddress": "kundesenter@kartverket.no",
       "role": "pointOfContact"
@@ -236,5 +282,33 @@
       "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
       "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/7fd4a1f7-be17-4dcb-8a16-df891dd0be9c"
     }
-  }
+  },
+  "additionalReferences": [
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/dybdedata-dekning"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://hybasapi.atgcp1-prod.kartverket.cloud/"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 8,
+    "om_produktet": 274,
+    "formaal": 13,
+    "bruksomraade": 85,
+    "omfang": 38,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 42,
+    "datafangst_og_produksjon": 52,
+    "vedlikehold": 3,
+    "presentasjon": 0,
+    "leveranse": 47,
+    "metadata": 15,
+    "tilleggsinformasjon": 4,
+    "datamodell": 4539
+  },
+  "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
