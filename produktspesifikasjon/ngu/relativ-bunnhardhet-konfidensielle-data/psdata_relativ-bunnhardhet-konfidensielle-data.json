@@ -1,0 +1,214 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Relativ bunnhardhet, konfidensielle data",
+  "format": "text/html",
+  "date": {
+    "creation": "2020-11-09",
+    "revision": "2020-11-09"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Margaret Dolan",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "Margaret.Dolan@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Relativ bunnhardhet, konfidensielle data",
+    "abstract": "Datasettet viser reflektivitetstyrke fra sjøbunnen. Reflektivitetsstyrke sier noe om sjøbunnens akustiske respons, noe som kan gi indikasjoner om sjøbunnenes beskaffenhet. Generelt vil en sterk tilbakerefleksjon indikere hard bunn, mens svakere refleksjon indikererer bløterer bunn. Sjøbunnens beskaffenhet tolket ut fra reflektivitet gir indikasjoner på type sediment og dermed også opplysninger om sedimentasjonsforhold og prosesser på bunnen.",
+    "purpose": {
+      "summary": "Gjennom prosessering av bunnreflektivitetsdataene (backscatter) kan en få fram detaljert informasjon om variasjoner i bunntypen. Slike data er svært nyttige og i mange tilfeller nødvendige for framstilling av geologiske kart over sjøbunnen.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Bunnreflekrivitet sammen med prøvetaking og undervannsvideo er et viktig datagrunnlag for tolkning av sedimenter og sedimentasjonsforhold på bunnen."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "equivalentScale": "1000"
+    },
+    "supplementalInformation": "Styrken på det reflekterte lydsignalet fra multistråle-ekkolodd er påvirket av flere komplekse egenskaper i både havbunnen og vannmassene. Signalstyrken påvirkes også av sedimentsortering, tetthet og bunntopografi, og må kombineres med prøvetaking eller visuelle observasjoner for å kunne tolkes riktig. Tilgang til og bruk av data som viser relativ bunnhardhet (bunnreflektivitet) er regulert av Sikkerhetsloven. I kystsonen er data med oppløsning bedre enn 50 m mellom hvert punkt klassifisert som konfidensielle og ikke offentlig tilgjengelige.",
+    "uniqueId": "https://data.geonorge.no/sosi/geologi/bunnreflektivitet_konfidelsiell",
+    "keyword": [
+      "havbunn",
+      "sjøbunn",
+      "backscatter",
+      "bunnreflektivitet",
+      "ekkolodd",
+      "flerstråleekkolodd",
+      "multistråleekkolodd",
+      "kartlegging",
+      "marin",
+      "sediment",
+      "hard",
+      "bløt",
+      "bunn",
+      "bunntype",
+      "MAREANO",
+      "akustisk",
+      "Norge digitalt",
+      "MarineGrunnkart",
+      "fellesDatakatalog",
+      "Geologi"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Tilgang til og bruk av data som viser relativ bunnhardhet (bunnreflektivitet) er regulert av Sikkerhetsloven. I kystsonen er data med oppløsning bedre enn 50 m mellom hvert punkt klassifisert som konfidensielle og ikke offentlig tilgjengelige."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Beskyttet",
+        "useConstraints": "Lisens",
+        "license": "No conditions apply to access and use",
+        "licenseUrl": "http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply"
+      },
+      "securityConstraints": {
+        "classification": "Konfidensielt"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Margaret Dolan",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Margaret.Dolan@ngu.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Janne Grete Wesche",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Janne.Wesche@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave Lepland",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Aave.Lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Kontinuerlig",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "2.0",
+        "eastBoundLongitude": "33.0",
+        "southBoundLatitude": "57.0",
+        "northBoundLatitude": "72.0"
+      },
+      "geographicDescription": [
+        "Norge",
+        "Barentshavet",
+        "Norskehavet"
+      ]
+    },
+    "date": {
+      "creation": "2020-11-09",
+      "publication": "2020-11-09",
+      "revision": "2020-11-09"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "67"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Kontinuerlig",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Datasettet er tolket og digitalisert av NGU, men grunnlagget for tolkninger er data fra Norges geologiske undersøkelse (NGU), Kartverkets sjødivisjon, IBCAO, OLEX og Institutt for Kontinentalsokkelundersøkelser (IKU). I tillegg er en rekke vitenskapelige artikler, rapporter og eldre kart brukt til sammensetting av dannelseskartet. Datatemaet Bunnsedimenter (dannelse), oversikt er hovedsakelig basert på analyser av sedimentprøver fra havbunnen og tolkning av analoge og digitale seismiske data. I begrenset omfang er det også blitt brukt tolkning av digitale reflektivitetsdata og havbunnsvideo. Vanndypsdata har inngått som støtte i tolkningen. Dataene er digitalisert og tilrettelagt vha. Arc GIS verktøy. Metodikken er beskrevet i egenskapsfeltene Målemetode og Geopåvisningtype. Temakoder og egenskaper følger i hovedsak SOSI-standarden."
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "Ingen online tilgang",
+          "deliveryService": {
+            "serviceProperty": {
+              "type": "Ingen online tilgang",
+              "value": "GEONORGE:OFFLINE"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2025-01-13",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Janne Grete Wesche",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "Janne.Wesche@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "217ebaa7-c575-4a01-a251-afea41d96415",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/217ebaa7-c575-4a01-a251-afea41d96415"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.mareano.no/tema/relativ-bunnhardhet"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/norges-geologiske-undersokelse/relativ-bunnhardhet"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/relativ-bunnhardhet"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 156,
+    "formaal": 32,
+    "bruksomraade": 18,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 109,
+    "vedlikehold": 3,
+    "presentasjon": 0,
+    "leveranse": 10,
+    "metadata": 18,
+    "tilleggsinformasjon": 80
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [Margaret.Dolan@ngu.no](mailto:Margaret.Dolan@ngu.no)"
+}

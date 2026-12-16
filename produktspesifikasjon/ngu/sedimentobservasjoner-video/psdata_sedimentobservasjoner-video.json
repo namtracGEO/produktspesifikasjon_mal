@@ -1,0 +1,202 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Sedimentobservasjoner - video",
+  "format": "text/html",
+  "date": {
+    "creation": "2020-11-09",
+    "revision": "2020-11-09"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Odd Harald Selboskar",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "Odd.Harald.Selboskar@NGU.NO",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Sedimentobservasjoner - video",
+    "abstract": "Datasettet viser plassering av linjer med videoopptak fra havbunnen, gjort enten med sleperigg eller miniubåt (ROV). Databasen viser hovedsakelig videolinjer samlet av NGU fra NGUs eget fartøy, men også en del eksterne data.",
+    "purpose": {
+      "summary": "Datasettet viser hvor NGU har gjort videoopptak fra havbunnen med den hensikt å kartlegge geologien på havbunnen.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Videoopptak av havbunnen danner et viktig datagrunnlag for maringeologisk tolkning og framstilling av ulike typer kart over havbunnen. Video av havbunnen gir et mer flatedekkende inntrykk enn prøver tatt i ett enkelt punkt."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "10 000, 100 000"
+    },
+    "supplementalInformation": "Datasettet består av posisjoner og videofiler (DIVX- og MPEG4-format) med opptak fra havbunnen.",
+    "uniqueId": "https://data.geonorge.no/sosi/geologi/sedimentobservasjoner_video",
+    "keyword": [
+      "havbunn",
+      "sediment",
+      "fjord",
+      "marin",
+      "observasjon",
+      "video",
+      "videolinje",
+      "Norge digitalt",
+      "Mareano",
+      "MarineGrunnkart",
+      "fellesDatakatalog",
+      "Geologi",
+      "NGU",
+      "Norges geologiske undersøkelse"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Odd Harald Selboskar",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Odd.Harald.Selboskar@NGU.NO",
+        "role": "owner"
+      },
+      {
+        "individualName": "Janne Grete Wesche",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "metadataansvarlig@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Odd Harald Selboskar",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Odd.Harald.Selboskar@NGU.NO",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "0.0",
+        "eastBoundLongitude": "33.0",
+        "southBoundLatitude": "56.0",
+        "northBoundLatitude": "82.0"
+      },
+      "geographicDescription": [
+        "Norskekysten",
+        "Norskehavet",
+        "Nordsjøen",
+        "Barentshavet"
+      ],
+      "temporalElement": {
+        "timePeriod": {
+          "beginPosition": "2020-11-09"
+        }
+      }
+    },
+    "date": {
+      "creation": "2020-11-09",
+      "publication": "2020-11-09",
+      "revision": "2020-11-09"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "53"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Datasettet viser plassering av linjer med videoopptak fra havbunnen, gjort enten med sleperigg eller miniubåt (ROV). Stedfesting av video-observasjoner er basert på moderne, nøyaktige GPS-målinger, som er korrigert for slep før innlegging i databasen."
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Ingen online tilgang",
+          "deliveryService": {
+            "serviceProperty": {
+              "type": "Ingen online tilgang",
+              "value": "GEONORGE:OFFLINE"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2025-01-13",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Janne Grete Wesche",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "metadataansvarlig@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "3b41a0dc-7b6f-44b5-8e67-e562bc57e262",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/3b41a0dc-7b6f-44b5-8e67-e562bc57e262"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.ngu.no/geologisk-kartlegging/kartleggingsmetoder"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 11,
+    "om_produktet": 101,
+    "formaal": 17,
+    "bruksomraade": 33,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 34,
+    "vedlikehold": 4,
+    "presentasjon": 0,
+    "leveranse": 8,
+    "metadata": 18,
+    "tilleggsinformasjon": 15
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [Odd.Harald.Selboskar@NGU.NO](mailto:Odd.Harald.Selboskar@NGU.NO)"
+}

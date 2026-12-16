@@ -1,0 +1,297 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Lager av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+  "format": "text/html",
+  "date": {
+    "creation": "2025-05-16",
+    "revision": "2026-04-24"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Markus Diesing",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "Markus.Diesing@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Lager av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+    "abstract": "Datasettet gir en oversikt over lager av organisk karbon (OK) i de øverste 10 cm av havbunnsedimenter i Nordsjøen og Skagerrak. Karbonlagrene måles i kilogram karbon per kvadratmeter (kg/m2) og er estimert med romlige modelleringsmetoder.",
+    "purpose": {
+      "summary": "Formålet med datasettet er å vise forekomster og mengde organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan anvendes som underlag i overordnet areal- og miljøplanlegging, habitatskartlegging, sårbarhetsanalyser, konsekvensutredninger i forbindelse med installasjoner på sjøbunnen osv."
+      }
+    },
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 500
+      }
+    },
+    "supplementalInformation": "Lager av organisk karbon er supplert med eget datasett, som viser usikkerheten (uncertainty) i de estimerte verdiene. Begge datasett er rasterdata med 500m oppløsning.",
+    "uniqueId": "c82729a3-9e96-49d6-9cd9-468b7e73f6ac",
+    "keyword": [
+      "Organisk karbon",
+      "sediment",
+      "havbunn",
+      "lager",
+      "Geologi",
+      "Mareano",
+      "ØkologiskGrunnkart",
+      "fellesDatakatalog",
+      "Vær og klima"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Detaljnivået på datasettet tilsier bruk innenfor kartmålestokken: 1:50.000 - 1:200.000."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD) 2.0",
+        "licenseUrl": "https://data.norge.no/nlod/no/2.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Markus Diesing",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Markus.Diesing@ngu.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Metadataansvarlig",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Metadataansvarlig@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave Lepand",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "aave.lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Ikke planlagt",
+    "extent": {
+      "geographicDescription": [
+        "Nordsjøen",
+        "Skagerrak"
+      ],
+      "temporalElement": {
+        "timePeriod": {
+          "beginPosition": "2026-04-27"
+        }
+      }
+    },
+    "date": {
+      "creation": "2025-05-16",
+      "publication": "2025-05-16",
+      "revision": "2026-04-24"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis dekning i forhold til datasettets utstrekning",
+        "measureDescription": "Datasettets faktiske kartlagte areal i forhold til datasettets spesifiserte utstrekning",
+        "result": "100"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "85"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Ikke planlagt",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Dataene er klassifisert og bearbeidet av NGU. De geologiske parameterne og tilsvarende usikkerhet i estimater er predikert vha. maskinlæring og romlig modellering. En rekke ulike datakilder er brukt, blant annet MAREANO, EMODnet, Bio-ORACLE og vitenskapelige publikasjoner."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/modellert-havbunnsgeologi-wms"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/capabilities/c82729a3-9e96-49d6-9cd9-468b7e73f6ac",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0&",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/atom/c82729a3-9e96-49d6-9cd9-468b7e73f6ac",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Modellert Havbunnsgeologi WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Modellert Havbunnsgeologi WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Lager av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0&",
+            "serviceProperty": {
+              "type": "Lager av organisk karbon i havbunnsedimenter i Nordsjøen og Skagerrak",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Metadataansvarlig",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "Metadataansvarlig@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "c82729a3-9e96-49d6-9cd9-468b7e73f6ac",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/c82729a3-9e96-49d6-9cd9-468b7e73f6ac"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/modellert-havbunnsgeologi-wms"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 95,
+    "formaal": 17,
+    "bruksomraade": 20,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 42,
+    "datafangst_og_produksjon": 36,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 61,
+    "metadata": 16,
+    "tilleggsinformasjon": 26
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [Markus.Diesing@ngu.no](mailto:Markus.Diesing@ngu.no)"
+}
