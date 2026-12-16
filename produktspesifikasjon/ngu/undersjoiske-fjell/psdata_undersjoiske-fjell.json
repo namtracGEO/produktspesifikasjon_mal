@@ -1,0 +1,302 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Undersjøiske fjell",
+  "format": "text/html",
+  "date": {
+    "creation": "2025-10-10",
+    "revision": "2025-10-15"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Margaret Dolan",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "Margaret.Dolan@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Undersjøiske fjell",
+    "abstract": "Datasettet indikerer hvor det finnes fjell på havbunnen i Barentshavet, Norskehavet og Nordsjøen. Punktdata viser fjelltopper – deres høyde, dybde og omkringliggende terreng. Polygondata avgrenser forhøyet terreng i grov målestokk (1:2 000 000) og gir utvidet informasjon om utstrekning og form på hvert undersjøiske fjell. Kartleggingen har avdekket en rekke høye fjell over 1000 meter, ofte kalt sjøfjell, som kan spille en viktig rolle for marine økosystemer. De fleste er imidlertid lavere enn dette. Dataene er utarbeidet av Norges geologiske undersøkelse, basert på analyse av et sammenstilt dybdedatasett fra 2024.",
+    "purpose": {
+      "summary": "Formålet med datasettet er å vise hvor det finnes fjell på havbunn. Bruksområdet er innen forvaltning, næringsutvikling, fiskeri og marint vern. Kartene gir en oversikt over fjell med ulike morfologiske egenskaper. De er nyttige for vurderinger i økosystemsammenheng, samt om det er behov for mer detaljert kartlegging eller tiltak i et område.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Havbunnen er ikke flat og ensartet. Det finnes daler, rygger og fjell med ulike størrelser. Relieffet under vann påvirker vannsirkulasjon, temperatur, fordeling av næringsstoffer og lysforhold mm. Landformer er dannet av en rekke geologiske prosesser og påvirker dagens sedimentasjonsmiljø. Spesielt større landformer som fjell og rygger har stor betydning for havets økosystemer og habitater, både på havbunnen og i vannsøylen."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "2 000 000"
+    },
+    "supplementalInformation": "Utfyllende beskrivelser av egenskaper og klassifisering av de tre datasettene finnes i et eget dokument.",
+    "uniqueId": "88ad7639-885f-4415-aded-c261f59c0071",
+    "keyword": [
+      "marin",
+      "terreng",
+      "fjell",
+      "dybde",
+      "høyde",
+      "naboterreng",
+      "sjøfjell",
+      "Geologi",
+      "Habitater og biotoper",
+      "Havområder",
+      "Mareano",
+      "Landskap",
+      "GEBCO",
+      "modellering"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Detaljnivået på datasettet tilsier bruk innenfor kartmålestokken: 1:500.000 - 1:5 000.000."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD) 2.0",
+        "licenseUrl": "https://data.norge.no/nlod/no/2.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Margaret Dolan",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Margaret.Dolan@ngu.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Aave Lepand",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "marinmetadata@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave Lepand",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "aave.lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "temporalElement": {
+        "timePeriod": {
+          "beginPosition": "2025-10-10"
+        }
+      }
+    },
+    "date": {
+      "creation": "2025-10-10",
+      "publication": "2025-10-10",
+      "revision": "2025-10-15"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:3575",
+        "name": "North Pole LAEA Europe, basert på WGS84"
+      },
+      {
+        "code": "EPSG:3575",
+        "name": "North Pole LAEA Europe, basert på WGS84"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis dekning i forhold til datasettets utstrekning",
+        "measureDescription": "Datasettets faktiske kartlagte areal i forhold til datasettets spesifiserte utstrekning",
+        "result": "100"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "71"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Fjelltopper og polygoner som representerer undersjøiske fjell er laget ved hjelp av automatiske metoder. Arbeidsflyten inkluderer bruk av en rekke GIS-verktøy for gjenkjenning av morfologiske enheter fra dybdedata, samt automatisert avgrensning av forhøyet terreng og lokalisering av fjelltopper.  \n\nAvgrensning av fjellpolygoner og videre klassifisering av topper på flat bunn eller i komplekst terreng er basert på en morfologisk «geomorphon»-analyse av dybdedata og avledede data. Et viktig avledet datasett er høyden relativ til den retningsbestemte medianverdien av dybden. Dette brukes både i den morfologiske analysen og til karakterisering av høyde av topper og polygoner over den omkringliggende havbunnen. Videre er spesialiserte geomorfologiske verktøy for avgrensing og karakterisering av morfologiske enheter brukt på resultater fra «geomorphon»-analyser. Videre filtrering av disse resultater vha. GIS-verktøy fjerner topper og polygoner som er dårlig definert eller ikke relevant i kartproduktet Undersjøiske fjell. Datagrunnlaget for hver fjelltopp ble kalkulert ut fra GEBCO_2024 «type identifier grid» (TID) ved å regne ut majoritetsklassen og prosent innen en 20 km sirkulær buffer rundt hver fjelltopp. Kvalitetsegenskap gir en indikasjon på hvor sikker man kan være på posisjon og morfologi.\n\nDatasettet Undersjøiske fjell er i vektorformat. Det er ikke etablert SOSI-standard for temakoder og egenskaper ennå."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/undersjøiske-fjell"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS?REQUEST=GetCapabilities&SERVICE=WMS&VERSION=1.3.0",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/capabilities/88ad7639-885f-4415-aded-c261f59c0071",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GDB"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/atom/88ad7639-885f-4415-aded-c261f59c0071",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Modellert Havbunnsgeologi WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Modellert Havbunnsgeologi WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Undersjøiske fjell",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/ModellertHavbunnsgeologiWMS?REQUEST=GetCapabilities&SERVICE=WMS&VERSION=1.3.0",
+            "serviceProperty": {
+              "type": "Undersjøiske fjell",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Aave Lepand",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "marinmetadata@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "88ad7639-885f-4415-aded-c261f59c0071",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/88ad7639-885f-4415-aded-c261f59c0071"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.ngu.no/Mareano/Databeskrivelser_Undersjoiske_fjell.pdf"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/undersjøiske-fjell"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 157,
+    "formaal": 52,
+    "bruksomraade": 60,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 16,
+    "datakvalitet": 42,
+    "datafangst_og_produksjon": 195,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 42,
+    "metadata": 17,
+    "tilleggsinformasjon": 19
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [Margaret.Dolan@ngu.no](mailto:Margaret.Dolan@ngu.no)"
+}
