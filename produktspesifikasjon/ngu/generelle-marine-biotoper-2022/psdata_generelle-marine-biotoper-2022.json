@@ -1,0 +1,321 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Generelle marine biotoper (2022)",
+  "format": "text/html",
+  "date": {
+    "creation": "2022-12-15",
+    "revision": "2025-02-24"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Margaret Dolan",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "Margaret.Dolan@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Generelle marine biotoper (2022)",
+    "abstract": "Kartet viser predikert fordeling av generelle marine biotoper i områdene undersøkt av kartleggingsprogrammet Mareano med video fram til 2019. Biotoper er områder med særegne bunndyrsamfunn og likt fysisk miljø. Hver biotop har oftest en unik sammensetning av arter. Hvilke arter dette er, bestemmes av miljøforholdene i området. NB! Det finnes en nyere modellering av generelle marine biotoper fra 2026.",
+    "purpose": {
+      "summary": "Biotopdata er en viktig kunnskap, og er svært interessant for vurdering av sårbarhet, artsrikhet og unikhet i et område. Dette er viktig informasjon ved utforming av forvaltningsplaner og annen rådgivning knyttet til bruk av havet.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Artene som lever på havbunnen er ikke jevnt fordelt, men opptrer flekkvis knyttet til ulike miljø og bunntyper, eller naturtyper. Denne fordelingen er viktig å kjenne til for å kunne forvalte havbunnen på en mest mulig bærekraftig måte. Kartene benyttes ved utforming av forvaltningsplaner og til annen rådgivning knyttet til bruk av havet."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "equivalentScale": "100000"
+    },
+    "supplementalInformation": "Biotopkartet dekker også noen områder som ble kartlagt i 2020 men så langt er ikke videoobservasjoner fra 2020 inkludert i modelleringen. Tolkningsgrunnlaget for disse data er detaljerte digitale dybdedata, geologiske tolkninger av havbunnssedimenter, distribusjon av marine arter og en rekke hydrologiske parametre.",
+    "uniqueId": "https://data.geonorge.no/sosi/natur/generelle_marine_biotoper_raster",
+    "keyword": [
+      "havbunn",
+      "miljø",
+      "sjøbunn",
+      "natur",
+      "naturtype",
+      "sediment",
+      "kontinentalsokkel",
+      "artsmangfold",
+      "biotop",
+      "bunndyr",
+      "kornstørrelse",
+      "miljøforhold",
+      "videoanalyse",
+      "modellering",
+      "prediksjon",
+      "habitat",
+      "Havområder",
+      "Habitater og biotoper",
+      "Artsfordeling",
+      "Biogeografiske områder",
+      "Åpne data",
+      "Norge digitalt",
+      "Mareano",
+      "modellbaserteVegprosjekter",
+      "fellesDatakatalog",
+      "Geologi",
+      "NGU",
+      "HI",
+      "Norge"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Detaljnivået på de ulike data tilsier bruk innenfor kartmålestokken: 1:50.000 - 1:2.000.000"
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Margaret Dolan",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Margaret.Dolan@ngu.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Janne Grete Wesche",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "metadataansvarlig@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave Lepland",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Aave.Lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Ikke planlagt",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "1.3",
+        "eastBoundLongitude": "37.0",
+        "southBoundLatitude": "62.0",
+        "northBoundLatitude": "80.5"
+      },
+      "geographicDescription": [
+        "Norge",
+        "Barentshavet",
+        "Norskehavet"
+      ]
+    },
+    "date": {
+      "creation": "2022-12-15",
+      "publication": "2022-12-15",
+      "revision": "2025-02-24"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "88"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Ikke planlagt",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Mareano bruker multivariat statistikk og romlig modellering for klassifikasjon, modellering og predikert utbredelse av biotopene. Basert på kvantitative videoobservasjoner av havbunnsfauna ved hjelp av TWINSPAN analyse ble 43 biotoper identifisert i området. Disse er representert som punktdata klassifisert etter biotop i medfølgende punktkartet. Geologiske, morfologiske og oseanografiske variabler er brukt som prediktorvariabler til å modellere og predikere de ulike biotopenes romlige utstrekning ved hjelp av en Random Forest modell som kobler sammen punktobservasjoner og prediktorvariabler."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/generelle-marine-biotoper"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/MarinNaturtyperWMS2?REQUEST=GetCapabilities&SERVICE=WMS",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "fylkesvis",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/capabilities/6121ce08-156f-480a-a6e4-d1f664d6ab00",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "regional inndeling",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/atom/6121ce08-156f-480a-a6e4-d1f664d6ab00",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Marine naturtyper WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/MarinNaturtyperWMS2?request=GetCapabilities&service=WMS",
+            "serviceProperty": {
+              "type": "Marine naturtyper WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "image/png"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Generelle marine biotoper (2022)",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/MarinNaturtyperWMS2?REQUEST=GetCapabilities&SERVICE=WMS",
+            "serviceProperty": {
+              "type": "Generelle marine biotoper (2022)",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG",
+            "version": "1.3.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Janne Grete Wesche",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "metadataansvarlig@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "6121ce08-156f-480a-a6e4-d1f664d6ab00",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/6121ce08-156f-480a-a6e4-d1f664d6ab00"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://mareano.no/en/topics/habitats/general-biotope-map/mareano-general-biotopes--2022-update-technical-summary"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/generelle-marine-biotoper"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/bunnhabitater/generelle-biotoper"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 150,
+    "formaal": 35,
+    "bruksomraade": 53,
+    "omfang": 22,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 75,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 47,
+    "metadata": 18,
+    "tilleggsinformasjon": 48
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [Margaret.Dolan@ngu.no](mailto:Margaret.Dolan@ngu.no)"
+}
