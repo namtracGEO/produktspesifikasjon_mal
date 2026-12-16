@@ -1,18 +1,18 @@
-metadataId: 7fd4a1f7-be17-4dcb-8a16-df891dd0be9c
-output_directory: produktspesifikasjon
-product_slug: dybdedatadekning
-updated: 2026-05-12
+metadataId: 999386cb-926e-45b5-9a1b-f71022747486
+output_directory: produktspesifikasjon/kartverket
+product_slug: vannstandsdata
+updated: 2026-03-18
 # 
-#ogc_feature_api: https://hybasapi.atgcp1-prod.kartverket.cloud/
+#ogc_feature_api: https://kos-pygeoapi.atkv3-dev.kartverket.cloud/collections
 #xmi_url: https://sosi.geonorge.no/svn/SOSI/SOSI Del 3/Statens kartverk/Havnedata_testing.xml
 #include_only_features:
 #  - Uttak
 #
- scopes: 
-   - name: Datamodell for dybdedata dekning
-     url: https://hybasapi.atgcp1-prod.kartverket.cloud/
-     generator: ogc_feature_api
-     description: Datamodellen brukes for å visualisere dekningsgrad for dybdedata i norske havområder
+# scopes: 
+#   - name: datafangst
+#     url: https://sosi.geonorge.no/svn/SOSI/SOSI Del 3/Kommunal- og moderniseringsdepartementet/Arealplan/Arealplan 5.0/PlanleggingIgangsatt.xml
+#     generator: xmi
+#     description: Datamodellen brukes for å legge ved gml filer for planområdet som brukes i tjenesten for varsel om planoppstart.
 #   - name: innsynstjeneste
 #     url: https://plandata.ft.dibk.no/services/planleggingigangsatt/collections
 #     generator: ogc_feature_api
