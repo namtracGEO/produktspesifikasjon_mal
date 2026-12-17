@@ -1,0 +1,295 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Sårbare marine biotoper – modellert utbredelse Svampskog",
+  "format": "text/html",
+  "date": {
+    "creation": "2019-04-16",
+    "revision": "2026-06-02"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Genoveva Gonzalez-Mirelis",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Sårbare marine biotoper – modellert utbredelse Svampskog",
+    "abstract": "Modellert utbredelse av sårbare marine biotoper basert på mengdefordeling fra observasjoner på MAREANO tokt og miljødata fra andre kilder. Biotopene er karakterisert av skjøre organismer som lett knuses ved fysisk påvirkning av havbunnen. Kartene viser områder hvor vi kan forvente å finne slike naturtyper basert på resultater fra matematiske modeller, med verdi-enhet n/100m2.\n\nDette datasettet viser den forventede fordelingen av «Hardbunnssvampaggregasjoner» sensu Buhl-Mortensen et al. (2019), type 1; men se også Burgos et al. (2020). Andre navn inkluderer (men er ikke begrenset til): «Hardbunnssvampskoger». Den tilsvarende generiske biotopen er: «xxxxxx oppreiste svamper xxxxx». Listen over indikatorer som brukes er: Antho dichotoma, Axinella infundibuliformis, Mycale lingua, Phakellia sp., Phakellia ventilabrum, Phakellia/Axinella. Et sammendrag av modellvalidering er oppgitt i produktarket.",
+    "purpose": {
+      "summary": "Disse datasettene er ment å identifisere områder som trenger målrettet forvaltning eller ytterligere undersøkelser på grunn av forventede høye tettheter av VME-indikatortaksa (mulig VME-tilstedeværelse; Baco et al., 2023).",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Disse datasettene kan brukes til å fremheve områder som kan kreve spesiell forvaltningsoppmerksomhet, eller som berettiger ytterligere datainnsamling på grunn av mulig høy tetthet av VME-indikatorer, dvs. potensiell tilstedeværelse av et VME (Baco et al. 2023). Høy tetthet betyr ikke nødvendigvis høy biomasse – (det kan være mange små individer).\nLaget som viser usikkerhet kan grovt tolkes som et bufferområde rundt forventede hotspots.\n\nBrukeren anbefales å sjekke modellens nøyaktighetsmålinger nøye (se produktark). Merk at lav CCC kan oppstå når modellen fanger opp romlige mønstre, men er skjev eller skalert feil i absolutte verdier."
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 200
+      }
+    },
+    "supplementalInformation": "Dette datasettet viser den forventede fordelingen av \"Hard bottom sponge aggregations\" ifølge Buhl-Mortensen et al. (2023), type 1; men se også Burgos et al. (2020). Andre navn inkluderer (men er ikke begrenset til): \"Hardbunnede svampeskoger\". Den tilsvarende generiske biotopen er: «Svampeaggregation – hardbunnede oppreist svamper». Listen over indikatorer som brukes er: Antho dichotoma, Axinella infundibuliformis, Mycale lingua, Phakellia sp., Phakellia ventilabrum og Phakellia/Axinella. En oppsummering av modellvalidering følger.\n\nOOB R2: 0.59, Utvidelse R2: 0.61,  VECV: 0.15,  CCC: 0.21.",
+    "uniqueId": "https://data.geonorge.no/sosi/artsmangfold/sarbare_marine_biotoper_modellert_svampsamfunn",
+    "keyword": [
+      "Hornsvamp",
+      "Kiselsvamp",
+      "Axinellidae",
+      "Antho dichotoma",
+      "Forgrenete svamper",
+      "Vifteformete svamper",
+      "Oppreiste svamper",
+      "svampskog",
+      "svampsamfunn",
+      "Mareano",
+      "Norge digitalt",
+      "fellesDatakatalog",
+      "Kyst og fiskeri",
+      "Natur",
+      "Norge"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Ingen begrensninger på bruk er oppgitt."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY-NC 4.0 (CC BY-NC 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Genoveva Gonzalez-Mirelis",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "kjell.bakkeplass@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicDescription": [
+        "Nordsjøen og Skagerrak",
+        "Barentshavet",
+        "Norskehavet"
+      ]
+    },
+    "date": {
+      "creation": "2019-04-16",
+      "publication": "2019-04-16",
+      "revision": "2026-06-02"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "SOSI produktspesifikasjon: Sårbare marine biotoper - modellert utbredelse",
+        "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "91"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "A regression model is trained on observed indicator densities (derived from MAREANO video) and environmental predictors (geology, oceanography, bathymetry). All taxa were pulled together prior to modelling such that the model is oblivious of species (taxon) identity. The model predicts indicator density for each grid cell; predictions are reported as the median. When a vulnerable biotope matches a generic biotope, sample-weighting is applied to better reflect that biotope’s distribution. Uncertainty is reported as half the central 68% interval, i.e. (84th percentile − 15.9th percentile)/2 (a heuristic measure of spread around the median that equals one standard deviation only for symmetric predictive distributions).\nFor modelling we used Quantile Regression Forests as applied in Hengl et al. (2018)\nValidation uses both internal and external approaches. Internal validation reports out‑of‑bag R². External validation uses a spatially aware, balanced split of the data (training set = 25% of observations) and reports R², variance explained by cross‑validation (VECV), and the concordance correlation coefficient (CCC). R² and VECV measure the proportion of explained variation; CCC measures agreement between predicted and observed values by combining precision and accuracy. All metrics range from 0–1 (1 = perfect)."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/register/versjoner/tegneregler/havforskningsinstituttet/sårbare-marine-biotoper-modellert-utbredelse-svampsamfunn"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/6e254580-54aa-48d4-b000-18993b86d386",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_sb/wms?service=WMS&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting2.geonorge.no/geonorge/ATOM-feeds/SarbareMarineBiotoperModellertSvampsamfunn_AtomFeedTIFF.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Sårbare marine biotoper – modellert utbredelse Svampskog",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_sb/wms?service=WMS&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "Sårbare marine biotoper – modellert utbredelse Svampskog",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-16",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "Kjell Bakkeplass",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "kjell.bakkeplass@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "6e254580-54aa-48d4-b000-18993b86d386",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/6e254580-54aa-48d4-b000-18993b86d386"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://mareano.no/"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/havforskningsinstituttet/sårbare-marine-biotoper-modellert-utbredelse"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/bunnhabitater/sarbare-biotoper"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 183,
+    "formaal": 28,
+    "bruksomraade": 93,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 38,
+    "datafangst_og_produksjon": 189,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 40,
+    "metadata": 14,
+    "tilleggsinformasjon": 84,
+    "datamodell": 77
+  },
+  "specificationContact": "Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)"
+}
