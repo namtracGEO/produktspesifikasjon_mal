@@ -1,0 +1,67 @@
+[
+  {
+    "name": "BentiskSekundærproduksjon",
+    "description": "Modellert årlig sekundærproduksjon hos bunndyr. NB: Det finnes en SOSI-produktspesifikasjon (Sendt inn) for «Bentisk sekundærproduksjon (produksjonsdata) grabb» med egen UML-modell i objektkatalogen – den bør brukes i stedet når den er godkjent. Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet (rasteret) med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "produksjon",
+        "type": "Real",
+        "description": "Modellert årlig produksjon i kilojoule per kvadratmeter per år (kJ/m²/år).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "redskap",
+        "type": "CharacterString",
+        "description": "Innsamlingsredskap modellen bygger på.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "grabb",
+              "label": "grabb"
+            },
+            {
+              "value": "bomtrål",
+              "label": "bomtrål"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "medKolonidannendeDyr",
+        "type": "Boolean",
+        "description": "Sann hvis kolonidannende dyr er tatt med i beregningen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Hvilken modellkjøring eller versjon rutenettet kommer fra.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]
