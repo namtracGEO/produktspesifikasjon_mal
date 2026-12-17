@@ -1,0 +1,246 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Sårbare marine biotoper – modellert utbredelse Glassvampsamfunn",
+  "format": "text/html",
+  "date": {
+    "creation": "2019-04-16",
+    "revision": "2026-04-30"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Genoveva Gonzalez-Mirelis",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Sårbare marine biotoper – modellert utbredelse Glassvampsamfunn",
+    "abstract": "Modellert utbredelse av sårbare marine biotoper basert på mengdefordeling fra observasjoner på MAREANO tokt og miljødata fra andre kilder. Biotopene er karakterisert av skjøre organismer som lett knuses ved fysisk påvirkning av havbunnen. Kartene viser områder hvor vi kan forvente å finne slike naturtyper basert på resultater fra matematiske modeller. Verdi-enheten er n/100m2.\nDatasettet viser forekomsten av Glassvampsamfunn og er definert som en sårbar biotop av Havforskningsinstituttet. \nDatasettet er basert på videoanalyse og dekker havområder der kartleggingsprogrammet MAREANO har samlet inn videomateriale.",
+    "purpose": {
+      "summary": "Datasettet viser leveområdene til habitater definert som sårbare og som det bør tas hensyn til i forbindelsen med planlegging av aktiviteter som kan føre til forstyrrelser.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan brukes som et verktøy for marin areal- og miljøplanlegging, sårbarhetsanalyser, habitatskartlegging og i forbindelse med installasjoner på havbunnen og aktiviteter som kan ha påvirkning på havbunnen."
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 200
+      }
+    },
+    "uniqueId": "https://data.geonorge.no/sosi/artsmangfold/sarbare_marine_biotoper_modellert_glassvampsamfunn",
+    "keyword": [
+      "Glassvamp",
+      "Hexactinellida",
+      "Cladorhiza gelida",
+      "Chondrocladia sp",
+      "Mareano",
+      "Norge digitalt",
+      "fellesDatakatalog",
+      "Kyst og fiskeri",
+      "Natur"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Ingen begrensninger på bruk er oppgitt."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY-NC 4.0 (CC BY-NC 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Genoveva Gonzalez-Mirelis",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "kjell.bakkeplass@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicDescription": [
+        "Norske havområder"
+      ]
+    },
+    "date": {
+      "creation": "2019-04-16",
+      "publication": "2019-04-16",
+      "revision": "2026-04-30"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "SOSI produktspesifikasjon: Sårbare marine biotoper - modellert utbredelse",
+        "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "86"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "A regression model is trained on observed indicator densities (derived from MAREANO video) and environmental predictors (geology, oceanography, bathymetry). All taxa were pulled together prior to modelling such that the model is oblivious of species (taxon) identity. The model predicts indicator density for each grid cell; predictions are reported as the median. When a vulnerable biotope matches a generic biotope, sample-weighting is applied to better reflect that biotope’s distribution. Uncertainty is reported as half the central 68% interval, i.e. (84th percentile − 15.9th percentile)/2 (a heuristic measure of spread around the median that equals one standard deviation only for symmetric predictive distributions).\nFor modelling we used Quantile Regression Forests as applied in Hengl et al. (2018)\nValidation uses both internal and external approaches. Internal validation reports out‑of‑bag R². External validation uses a spatially aware, balanced split of the data (training set = 25% of observations) and reports R², variance explained by cross‑validation (VECV), and the concordance correlation coefficient (CCC). R² and VECV measure the proportion of explained variation; CCC measures agreement between predicted and observed values by combining precision and accuracy. All metrics range from 0–1 (1 = perfect)."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/register/versjoner/tegneregler/havforskningsinstituttet/sårbare-marine-biotoper-modellert-utbredelse-glassvampsamfunn"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/88f960a6-8f8e-4ef2-8b49-e2bf16aa2f1d",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting2.geonorge.no/geonorge/ATOM-feeds/SarbareMarineBiotoperModellertGlassvampsamfunn_AtomFeedTIFF.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-16",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "datahjelp@hi.no",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "datahjelp@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "88f960a6-8f8e-4ef2-8b49-e2bf16aa2f1d",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/88f960a6-8f8e-4ef2-8b49-e2bf16aa2f1d"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.mareano.no/tema/bunnhabitater/sarbare-biotoper"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/havforskningsinstituttet/sårbare-marine-biotoper-modellert-utbredelse"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/bunnhabitater/sarbare-biotoper"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 136,
+    "formaal": 26,
+    "bruksomraade": 28,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 38,
+    "datafangst_og_produksjon": 189,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 16,
+    "metadata": 13,
+    "tilleggsinformasjon": 6,
+    "datamodell": 77
+  },
+  "specificationContact": "Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)"
+}
