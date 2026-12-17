@@ -1,0 +1,54 @@
+[
+  {
+    "name": "ModellertTetthet",
+    "description": "Modellert forventet tetthet av Sjøfjærsamfunn. NB: Det finnes en godkjent SOSI-produktspesifikasjon «Sårbare marine biotoper – modellert utbredelse» – den bør gjenbrukes. Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet (rasteret) med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tetthet",
+        "type": "Real",
+        "description": "Forventet antall per 100 m² (n/100m²).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "biotop",
+        "type": "CharacterString",
+        "description": "Hvilken sårbar biotop rutenettet gjelder.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "Sjøfjærsamfunn",
+              "label": "Sjøfjærsamfunn"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Hvilken modellkjøring eller versjon rutenettet kommer fra.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

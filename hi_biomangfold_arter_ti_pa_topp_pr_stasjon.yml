@@ -2,3 +2,8 @@ metadataId: 9cbd7839-33cc-4369-b96f-944805ba316f
 output_directory: produktspesifikasjon/hi
 product_slug: biomangfold-arter-ti-pa-topp-pr-stasjon
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/biomangfold-arter-ti-pa-topp-pr-stasjon/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

@@ -2,3 +2,8 @@ metadataId: eb9a33a8-1c0b-4c57-b9a2-8bcfc922e8dc
 output_directory: produktspesifikasjon/hi
 product_slug: sarbare-marine-biotoper-modellert-utbredelse-stylasteridhage
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sarbare-marine-biotoper-modellert-utbredelse-stylasteridhage/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'
