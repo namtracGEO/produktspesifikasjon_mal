@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ModellertTetthet",
+    "description": "Modellert forventet tetthet av sårbare biotoper. NB: Godkjent SOSI-PS «Sårbare marine biotoper – modellert utbredelse» finnes og bør gjenbrukes. Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tetthet",
+        "type": "Real",
+        "description": "Forventet antall per 100 m² (n/100m²).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "biotop",
+        "type": "CharacterString",
+        "description": "Hvilken sårbar biotop rutenettet gjelder.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Modellkjøring eller versjon.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]
