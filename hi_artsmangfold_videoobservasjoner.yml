@@ -1,0 +1,9 @@
+metadataId: ffb4ad9b-64d4-4387-a01a-1a8137f9dc84
+output_directory: produktspesifikasjon/hi
+product_slug: artsmangfold-videoobservasjoner
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/artsmangfold-videoobservasjoner/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

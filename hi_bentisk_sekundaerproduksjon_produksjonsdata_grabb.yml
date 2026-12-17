@@ -1,0 +1,9 @@
+metadataId: 5f912a35-d9af-4324-b32a-9f4199fe0154
+output_directory: produktspesifikasjon/hi
+product_slug: bentisk-sekundaerproduksjon-produksjonsdata-grabb
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/bentisk-sekundaerproduksjon-produksjonsdata-grabb/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

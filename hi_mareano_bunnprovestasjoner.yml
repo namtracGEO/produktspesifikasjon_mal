@@ -1,0 +1,9 @@
+metadataId: 1f9e17d4-bf56-4bf4-a2a8-7d17a0873761
+output_directory: produktspesifikasjon/hi
+product_slug: mareano-bunnprovestasjoner
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/mareano-bunnprovestasjoner/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

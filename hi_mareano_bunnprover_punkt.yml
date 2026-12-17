@@ -1,0 +1,9 @@
+metadataId: ccff1ba4-898b-4b47-a4a8-ba5466922d20
+output_directory: produktspesifikasjon/hi
+product_slug: mareano-bunnprover-punkt
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/mareano-bunnprover-punkt/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

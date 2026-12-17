@@ -1,0 +1,9 @@
+metadataId: f81a2152-7f1a-44f4-9814-37d05211cb6a
+output_directory: produktspesifikasjon/hi
+product_slug: mikroplast-i-marine-sedimenter
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/mikroplast-i-marine-sedimenter/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

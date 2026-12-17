@@ -1,0 +1,9 @@
+metadataId: c0dd755e-bcbf-4ada-bd4b-386dfbc37c92
+output_directory: produktspesifikasjon/hi
+product_slug: mareano-referansestasjoner
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/mareano-referansestasjoner/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

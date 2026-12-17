@@ -1,0 +1,9 @@
+metadataId: 26b35642-bc09-4262-8ac6-b12550be7741
+output_directory: produktspesifikasjon/hi
+product_slug: tralspor
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/tralspor/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

@@ -1,0 +1,1285 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Sårbare marine biotoper – modellert utbredelse Umbellula bestander",
+  "format": "text/html",
+  "date": {
+    "creation": "2019-04-16",
+    "revision": "2026-06-02"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Genoveva Gonzalez-Mirelis",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Sårbare marine biotoper – modellert utbredelse Umbellula bestander",
+    "abstract": "Modellert utbredelse av sårbare marine biotoper basert på mengdefordeling fra observasjoner på MAREANO tokt og miljødata fra andre kilder. Biotopene er karakterisert av skjøre organismer som lett knuses ved fysisk påvirkning av havbunnen. Kartene viser områder hvor vi kan forvente å finne slike naturtyper basert på resultater fra matematiske modeller. Verdi-enheten er n/100m2.\nDatasettet viser forekomsten av dyphavssjøfjæren Umbellula encrinus og er definert som en sårbar biotop av Havforskningsinstituttet. Datasettet er basert på videoanalyse og dekker havområder der kartleggingsprogrammet MAREANO har samlet inn videomateriale.\n\nDyphavssjøfjæren Umbellula encrinus forekommer stedvis relativt tett fra midtre kontinentalskråning (ca 800 m dyp) og nedover. Denne store sjøfjæren kan bli mer enn 2 meter høy. Umbellula kan sies å representere dyphavets svar på sjøfjærbunn som finnes på grunnere vann i Atlantisk vann. Ofte forekommer det høye tettheter av hulebyggende amfipoder (samme krepsdyrgruppe som tanglopper tilhører) i områder med Umbellula.",
+    "purpose": {
+      "summary": "Datasettet viser leveområdene til habitater definert som sårbare og som det bør tas hensyn til i forbindelsen med planlegging av aktiviteter som kan føre til forstyrrelser.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan brukes som et verktøy for marin areal- og miljøplanlegging, sårbarhetsanalyser, habitatskartlegging og i forbindelse med installasjoner på havbunnen og aktiviteter som kan ha påvirkning på havbunnen."
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 200
+      }
+    },
+    "uniqueId": "https://data.geonorge.no/sosi/artsmangfold/sarbare_marine_biotoper_modellert_umbellula-bestander",
+    "keyword": [
+      "Umbellulabestander",
+      "Dyphavssjøfjær",
+      "sjøfjær",
+      "Sårbare arter",
+      "Mareano",
+      "Norge digitalt",
+      "fellesDatakatalog",
+      "Kyst og fiskeri",
+      "Natur",
+      "Norge"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Ingen begrensninger på bruk er oppgitt."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY-NC 4.0 (CC BY-NC 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Genoveva Gonzalez-Mirelis",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "genoveva.gonzalez-mirelis@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "datahjelp@hi.no",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "kjell.bakkeplass@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Årlig",
+    "extent": {
+      "geographicDescription": [
+        "Norske havområder",
+        "Barentshavet",
+        "Norskehavet"
+      ]
+    },
+    "date": {
+      "creation": "2019-04-16",
+      "publication": "2019-04-16",
+      "revision": "2026-06-02"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "SOSI produktspesifikasjon: Sårbare marine biotoper - modellert utbredelse",
+        "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "86"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Årlig",
+    "maintenanceAndUpdateStatement": "Fullført"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "A regression model is trained on observed indicator densities (derived from MAREANO video) and environmental predictors (geology, oceanography, bathymetry). All taxa were pulled together prior to modelling such that the model is oblivious of species (taxon) identity. The model predicts indicator density for each grid cell; predictions are reported as the median. When a vulnerable biotope matches a generic biotope, sample-weighting is applied to better reflect that biotope’s distribution. Uncertainty is reported as half the central 68% interval, i.e. (84th percentile − 15.9th percentile)/2 (a heuristic measure of spread around the median that equals one standard deviation only for symmetric predictive distributions).\nFor modelling we used Quantile Regression Forests as applied in Hengl et al. (2018)\nValidation uses both internal and external approaches. Internal validation reports out‑of‑bag R². External validation uses a spatially aware, balanced split of the data (training set = 25% of observations) and reports R², variance explained by cross‑validation (VECV), and the concordance correlation coefficient (CCC). R² and VECV measure the proportion of explained variation; CCC measures agreement between predicted and observed values by combining precision and accuracy. All metrics range from 0–1 (1 = perfect)."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/register/versjoner/tegneregler/havforskningsinstituttet/sårbare-marine-biotoper-modellert-utbredelse-umbellula-bestander"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/a35cde28-ccb1-4310-a84d-7e6797de3e64",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting2.geonorge.no/geonorge/ATOM-feeds/SarbareMarineBiotoperModellertUmbellulaBestander_AtomFeedTIFF.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GeoTIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "produksjonsdata_bomtraal_xC",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "produksjonsdata_bomtraal_xC",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "korallrev_modellerte_omraader",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi:korallrev_modellerte_omraader/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "korallrev_modellerte_omraader",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "polygon_blotbunnssvampsamfunn",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "polygon_blotbunnssvampsamfunn",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_hardbottom_coralgarden",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_hardbottom_coralgarden",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "SB_Svampspikelbunn_(boreal_ostur)_pred_error",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "SB_Svampspikelbunn_(boreal_ostur)_pred_error",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "SB_Svampskog_median_pred_densityPer100m2",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "SB_Svampskog_median_pred_densityPer100m2",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "hornkorall_paragorgia_arborea",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "hornkorall_paragorgia_arborea",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "SB_Sjoefjaerbunn_pred_error",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "SB_Sjoefjaerbunn_pred_error",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "bomtraal_arter",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "bomtraal_arter",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "SB_Sjoefjaerbunn_median_pred_densityPer100m2",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "SB_Sjoefjaerbunn_median_pred_densityPer100m2",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "bomtraal_individer",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "bomtraal_individer",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "SB_Svampskog_pred_error",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "SB_Svampskog_pred_error",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "biotopes_stations_2023",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "biotopes_stations_2023",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "grabb_individer",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "grabb_individer",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "biotopes_stations",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "biotopes_stations",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "produksjons_data",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "produksjons_data",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "mareanovideo_test",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "mareanovideo_test",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "slede_individer",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "slede_individer",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_hardbottom_spongegarden",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_hardbottom_spongegarden",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "hornkorall_primnoa_resedaeformis",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "hornkorall_primnoa_resedaeformis",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "korallrev_vernede_omraader",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "korallrev_vernede_omraader",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "produksjonsdata_bomtraal_wC",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "produksjonsdata_bomtraal_wC",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "hornkorall_isidella_lofotensis",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "hornkorall_isidella_lofotensis",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "grabb_arter",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "grabb_arter",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "polygon_hardbunnskorallskog",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "polygon_hardbunnskorallskog",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "korallobservasjoner_video",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "korallobservasjoner_video",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Observerte saarbare marine bunndyr (VME) fra Mareano",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "Observerte saarbare marine bunndyr (VME) fra Mareano",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_seapen_fields",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_seapen_fields",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "korallrev_observert_rev",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "korallrev_observert_rev",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "slede_arter",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "slede_arter",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "produksjonsdata_grabb_xC",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "produksjonsdata_grabb_xC",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "polygon_blotbunnskorallskog",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "polygon_blotbunnskorallskog",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_softbottom_coralgarden",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_softbottom_coralgarden",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "polygon_sjofjaerbunn",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "polygon_sjofjaerbunn",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_umbellula_fields",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_umbellula_fields",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "polygon_dypvannsjofjaer",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "polygon_dypvannsjofjaer",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "korallrev_identifiserte_omraader",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "korallrev_identifiserte_omraader",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "slede_biomasse",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "slede_biomasse",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "polygon_glassvampbestander",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "polygon_glassvampbestander",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "polygon_hardbunnssvampsamfunn",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "polygon_hardbunnssvampsamfunn",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "SB_Bloetbunnskorallskog_(Grisehalekorall)_median_pred_densityPer100m2",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "SB_Bloetbunnskorallskog_(Grisehalekorall)_median_pred_densityPer100m2",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_coldwater_sponge",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_coldwater_sponge",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "produksjonsdata_grabb_wC",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "produksjonsdata_grabb_wC",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "hornkorall_radicipes",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "hornkorall_radicipes",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_nephtheidae_medow",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_nephtheidae_medow",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "vme_softbottom_spongegarden",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "vme_softbottom_spongegarden",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "hornkorall_paramuricea_placomus",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "hornkorall_paramuricea_placomus",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "mareanovideo_fil",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "mareanovideo_fil",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "svamper_video",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "svamper_video",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "arter_video",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "arter_video",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "bomtraal_biomasse",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "bomtraal_biomasse",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "grabb_biomasse",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "grabb_biomasse",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PNG"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-16",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "datahjelp@hi.no",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "datahjelp@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "a35cde28-ccb1-4310-a84d-7e6797de3e64",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/a35cde28-ccb1-4310-a84d-7e6797de3e64"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/havforskningsinstituttet/sårbare-marine-biotoper-modellert-utbredelse"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/bunnhabitater/sarbare-biotoper"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 200,
+    "formaal": 26,
+    "bruksomraade": 28,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 12,
+    "datakvalitet": 38,
+    "datafangst_og_produksjon": 189,
+    "vedlikehold": 2,
+    "presentasjon": 2,
+    "leveranse": 340,
+    "metadata": 13,
+    "tilleggsinformasjon": 4,
+    "datamodell": 78
+  },
+  "specificationContact": "Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)"
+}

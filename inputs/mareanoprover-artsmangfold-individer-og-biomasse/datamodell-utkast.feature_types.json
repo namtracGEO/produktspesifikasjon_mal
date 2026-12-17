@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Stasjon",
+    "description": "Mareanoprøver - Artsmangfold, individer og biomasse.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Stasjonens posisjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "identifikasjon",
+        "type": "CharacterString",
+        "description": "Unik identifikasjon av objektet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "description": "Når dataene ble samlet inn.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "stasjonsnummer",
+        "type": "CharacterString",
+        "description": "Stasjonsnummer.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "redskap",
+        "type": "CharacterString",
+        "description": "Redskap.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        },
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "grabb",
+              "label": "grabb"
+            },
+            {
+              "value": "bomtrål",
+              "label": "bomtrål"
+            },
+            {
+              "value": "slede",
+              "label": "slede"
+            },
+            {
+              "value": "boxcorer",
+              "label": "boxcorer"
+            },
+            {
+              "value": "multicorer",
+              "label": "multicorer"
+            },
+            {
+              "value": "video",
+              "label": "video"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        }
+      },
+      {
+        "name": "dybde",
+        "type": "Real",
+        "description": "Dybde i meter.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "art",
+        "type": "CharacterString",
+        "description": "Art (vitenskapelig navn, helst med AphiaID).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "antallIndivider",
+        "type": "Integer",
+        "description": "Antall individer.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "biomasse",
+        "type": "Real",
+        "description": "Våtvekt i gram.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

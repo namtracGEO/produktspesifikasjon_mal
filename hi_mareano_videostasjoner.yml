@@ -1,0 +1,9 @@
+metadataId: 8bb5b637-51a8-4f0d-905a-378493ae2354
+output_directory: produktspesifikasjon/hi
+product_slug: mareano-videostasjoner
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/mareano-videostasjoner/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

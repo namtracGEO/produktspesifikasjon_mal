@@ -1,0 +1,9 @@
+metadataId: 58710d15-bad5-40e1-bcce-29c4b67cc787
+output_directory: produktspesifikasjon/hi
+product_slug: mareanoprover-artsmangfold-individer-og-biomasse
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/mareanoprover-artsmangfold-individer-og-biomasse/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

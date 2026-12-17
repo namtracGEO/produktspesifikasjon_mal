@@ -1,0 +1,9 @@
+metadataId: add1fae5-7a89-4989-95cc-e893ecb4dbf5
+output_directory: produktspesifikasjon/hi
+product_slug: sarbare-marine-bunndyr-observasjonsdata
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sarbare-marine-bunndyr-observasjonsdata/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

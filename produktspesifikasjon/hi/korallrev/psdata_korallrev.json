@@ -1,0 +1,409 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Korallrev",
+  "format": "text/html",
+  "date": {
+    "creation": "2014-12-12",
+    "revision": "2026-12-16"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Pål Buhl-Mortensen",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "paal.buhl.mortensen@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Korallrev",
+    "abstract": "Kartet viser dokumenterte og stedfestede korallrev av steinkorallen Lophelia pertusa (Desmophyllum pertusum).\nForekomstene av korallrev er angitt som punkter på kart. Disse utgjør verdifull informasjon som beslutningsgrunnlag ved vurdering av nye oppdrettskonsesjoner, utslipp i sjø, deponering, utbygging av petroleumsrelaterte installasjoner, og regulering av fiskeriaktivitet.\n\nFor mer informasjon om korallrev se: https://www.mareano.no/tema/kaldtvannskoraller/korallrev-1\n\nVisning på MAREANO kartportal: https://kart.mareano.no/mareano/mareanoPolar.html?#maps/7555",
+    "purpose": {
+      "summary": "Forvaltning og forskning.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Dataene egner seg for fremstilling av temakart, oversiktskart, interaktive kart, kartløsninger på internett og til geografiske analyser. \nForvaltning og forskning. Datasettet er en del av det offentlige kartgrunnlaget.\nDataene egner seg for bruk i kommuneplaner, kystsoneplaner og veiutbyggingsplaner.\nDatasettet Korallrev utgjør verdifull informasjon som beslutningsgrunnlag ved vurdering av nye oppdrettskonsesjoner, utslipp i sjø, deponering, utbygging av petroleumsrelaterte installasjoner, og regulering av fiskeriaktivitet."
+      }
+    },
+    "topicCategory": [
+      "Biologisk mangfold"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "100000"
+    },
+    "supplementalInformation": "For mer informasjon om korallrev dataene se:\nhttps://www.mareano.no/tema/kaldtvannskoraller/korallrev-1",
+    "uniqueId": "https://data.geonorge.no/sosi/biomangfold/korallrev",
+    "keyword": [
+      "Korallrev",
+      "Lophelia pertusa",
+      "Steinkorall",
+      "Desmophyllum pertusum",
+      "Biogeografiske områder",
+      "Habitater og biotoper",
+      "Artsfordeling",
+      "Inspire",
+      "Det offentlige kartgrunnlaget",
+      "Norge digitalt",
+      "geodataloven",
+      "Mareano",
+      "modellbaserteVegprosjekter",
+      "fellesDatakatalog",
+      "Kyst og fiskeri",
+      "KorallrevSupertype",
+      "DybdeIntervall",
+      "BmNaturtype_Korall",
+      "BmKilde",
+      "minimumsdybde",
+      "maksimumsdybde",
+      "naturtype",
+      "kildeNavn",
+      "kildeTittel",
+      "kildetype",
+      "kildeÅr",
+      "observasjonsMetode",
+      "observasjonsSted",
+      "observasjonsStart",
+      "observasjonsSlutt"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Ingen begrensninger på bruk er oppgitt."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0",
+        "otherConstraints": "Ved bruk skal det refereres til Havforskningsinstituttet"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Pål Buhl-Mortensen",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "paal.buhl.mortensen@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "kjell.bakkeplass@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Kjell Bakkeplass",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "kjell.bakkeplass@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "0.0",
+        "eastBoundLongitude": "38.0",
+        "southBoundLatitude": "56.0",
+        "northBoundLatitude": "74.0"
+      },
+      "geographicDescription": [
+        "Norske havområder"
+      ]
+    },
+    "date": {
+      "creation": "2014-12-12",
+      "publication": "2014-12-12",
+      "revision": "2026-12-16"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:25832",
+        "name": "EUREF89 UTM sone 32, 2d"
+      },
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:25835",
+        "name": "EUREF89 UTM sone 35, 2d"
+      },
+      {
+        "code": "EPSG:3035",
+        "name": "EUREF89 / ETRS89-LAEA Europe"
+      },
+      {
+        "code": "EPSG:4258",
+        "name": "EUREF 89 Geografisk (ETRS 89) 2d"
+      },
+      {
+        "code": "EPSG:25832",
+        "name": "EUREF89 UTM sone 32, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services",
+        "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "SOSI-produktspesifikasjon: Korallrev",
+        "descriptiveResult": "Dataene er i henhold til produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Sosi applikasjonsskjema",
+        "descriptiveResult": "SOSI-filer er i henhold til applikasjonsskjema"
+      },
+      {
+        "nameOfMeasure": "Sosi applikasjonsskjema",
+        "descriptiveResult": "GML-filer er i henhold til applikasjonsskjema"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "98"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Korallrev er bare kartlagt i noen områder. Det er store områder som ikke er kartlagt og som bør kartlegges. Dybde er angitt på to ulike måter: ett dyp for midtpunkt av registrering, eller to dyp som angir dybdeutstrekning som et intervall fra grunneste lokale forekomst til dypeste. Presisjonen i dybdeangivelsen varierer fra Svært god (nærmeste hele meter) målt fr a nøyaktige dybdekart under observasjon med undervannsvideo, til Noe omtrentlig (nærmeste hele ti-meter) anslått av enkelte fiskere. Geografisk posisjon er målt med ulike metoder og presisjonen varierer fra Svært god(+/-50m) til Omtrentlig (+/-1000m). Datasettet egner seg til bruk i målestokk 100 000 - 7 500 000."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/register/versjoner/tegneregler/havforskningsinstituttet/korallrev"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "fylkesvis, kommunevis, landsfiler",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/31edb985-138e-46a7-a910-a0c1cd9baf4c",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "GML"
+          },
+          {
+            "formatName": "PostGIS"
+          },
+          {
+            "formatName": "SOSI"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "fylkesvis, kommunevis, landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Korallrev_AtomFeedFGDB.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "fylkesvis, kommunevis, landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Korallrev_AtomFeedGML.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GML"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "fylkesvis, kommunevis, landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Korallrev_AtomFeedPostGIS.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "PostGIS"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "fylkesvis, kommunevis, landsfiler",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/Korallrev_AtomFeedSOSI.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "SOSI"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Korallrev WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/korallrev_observert_rev/ows?request=GetCapabilities&service=WMS",
+            "serviceProperty": {
+              "type": "Korallrev WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "jpg"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Identifiserte korall områder WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://kart.hi.no/mareano/mareano_biologi/korallrev_observert_rev/ows?request=GetCapabilities&service=WMS",
+            "serviceProperty": {
+              "type": "Identifiserte korall områder WMS",
+              "value": "Tjenestelag"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "WMS-tjeneste"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-17",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "Kjell Bakkeplass",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "kjell.bakkeplass@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "31edb985-138e-46a7-a910-a0c1cd9baf4c",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/31edb985-138e-46a7-a910-a0c1cd9baf4c"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.mareano.no/tema/kaldtvannskoraller/korallrev-1"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/havforskningsinstituttet/korallrev"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/kaldtvannskoraller/korallrev-1"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 145,
+    "formaal": 3,
+    "bruksomraade": 62,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 36,
+    "datakvalitet": 83,
+    "datafangst_og_produksjon": 105,
+    "vedlikehold": 4,
+    "presentasjon": 2,
+    "leveranse": 73,
+    "metadata": 14,
+    "tilleggsinformasjon": 14,
+    "datamodell": 75
+  },
+  "specificationContact": "Havforskningsinstituttet, [paal.buhl.mortensen@hi.no](mailto:paal.buhl.mortensen@hi.no)"
+}

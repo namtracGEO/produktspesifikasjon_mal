@@ -1,0 +1,9 @@
+metadataId: 851bfa1c-c48a-42a2-83c6-11a4662b6d1d
+output_directory: produktspesifikasjon/hi
+product_slug: artsmangfold-videoobserverte-korallbunntyper
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/artsmangfold-videoobserverte-korallbunntyper/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

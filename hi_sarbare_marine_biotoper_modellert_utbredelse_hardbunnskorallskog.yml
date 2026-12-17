@@ -1,0 +1,9 @@
+metadataId: 4ff25cac-55f1-47ee-bb9f-bf48915bd60b
+output_directory: produktspesifikasjon/hi
+product_slug: sarbare-marine-biotoper-modellert-utbredelse-hardbunnskorallskog
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sarbare-marine-biotoper-modellert-utbredelse-hardbunnskorallskog/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

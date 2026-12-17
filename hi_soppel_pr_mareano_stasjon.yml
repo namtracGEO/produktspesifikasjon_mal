@@ -1,0 +1,9 @@
+metadataId: 377df21d-86fe-42c1-a5af-5bf7986f44dc
+output_directory: produktspesifikasjon/hi
+product_slug: soppel-pr-mareano-stasjon
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/soppel-pr-mareano-stasjon/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

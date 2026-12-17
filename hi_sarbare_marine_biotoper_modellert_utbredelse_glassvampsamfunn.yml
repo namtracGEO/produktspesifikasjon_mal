@@ -1,0 +1,9 @@
+metadataId: 88f960a6-8f8e-4ef2-8b49-e2bf16aa2f1d
+output_directory: produktspesifikasjon/hi
+product_slug: sarbare-marine-biotoper-modellert-utbredelse-glassvampsamfunn
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sarbare-marine-biotoper-modellert-utbredelse-glassvampsamfunn/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

@@ -1,0 +1,9 @@
+metadataId: 7bc25711-fc24-4a99-9e12-abbfb5de56cc
+output_directory: produktspesifikasjon/hi
+product_slug: mareano-kjemistasjoner
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/mareano-kjemistasjoner/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

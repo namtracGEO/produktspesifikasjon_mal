@@ -1,0 +1,44 @@
+[
+  {
+    "name": "BentiskSekundærproduksjon",
+    "description": "Modellert årlig sekundærproduksjon fra bomtrål. NB: SOSI-PS «Bentisk sekundærproduksjon (produksjonsdata)» er sendt inn i registeret med egen UML-modell. Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "produksjon",
+        "type": "Real",
+        "description": "kJ/m²/år.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "medKolonidannendeDyr",
+        "type": "Boolean",
+        "description": "Sann hvis kolonidannende dyr er med.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Modellkjøring eller versjon.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

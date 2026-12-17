@@ -1,0 +1,9 @@
+metadataId: e9755acf-108f-4cc8-93b0-9140bb664961
+output_directory: produktspesifikasjon/hi
+product_slug: bentisk-sekundaerproduksjon-produksjonsdata-bomtral
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/bentisk-sekundaerproduksjon-produksjonsdata-bomtral/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

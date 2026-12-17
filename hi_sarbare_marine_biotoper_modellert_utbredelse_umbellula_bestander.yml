@@ -1,0 +1,9 @@
+metadataId: a35cde28-ccb1-4310-a84d-7e6797de3e64
+output_directory: produktspesifikasjon/hi
+product_slug: sarbare-marine-biotoper-modellert-utbredelse-umbellula-bestander
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sarbare-marine-biotoper-modellert-utbredelse-umbellula-bestander/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

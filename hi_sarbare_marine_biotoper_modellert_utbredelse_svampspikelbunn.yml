@@ -1,0 +1,9 @@
+metadataId: e49753ea-b4ce-4317-910a-aa226002872f
+output_directory: produktspesifikasjon/hi
+product_slug: sarbare-marine-biotoper-modellert-utbredelse-svampspikelbunn
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sarbare-marine-biotoper-modellert-utbredelse-svampspikelbunn/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

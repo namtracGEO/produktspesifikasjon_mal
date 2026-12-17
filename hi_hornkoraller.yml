@@ -1,0 +1,9 @@
+metadataId: fa06de24-a6b9-464c-9c46-fbb33ebb1482
+output_directory: produktspesifikasjon/hi
+product_slug: hornkoraller
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/hornkoraller/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

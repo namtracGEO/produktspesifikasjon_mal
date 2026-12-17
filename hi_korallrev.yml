@@ -1,0 +1,9 @@
+metadataId: 31edb985-138e-46a7-a910-a0c1cd9baf4c
+output_directory: produktspesifikasjon/hi
+product_slug: korallrev
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/korallrev/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'
