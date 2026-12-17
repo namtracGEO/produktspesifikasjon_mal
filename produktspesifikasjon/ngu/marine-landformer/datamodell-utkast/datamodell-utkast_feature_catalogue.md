@@ -1,0 +1,48 @@
+#### MarinLandform
+
+Marine landformer tolket fra dybdedata.<br /><br />UTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.
+
+Egenskaper
+
+<table class="feature-attribute-table">
+  <thead>
+    <tr>
+      <th>Egenskap</th>
+      <th>Beskrivelse</th>
+      <th>Type</th>
+      <th>Multiplisitet</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>område</td>
+      <td>Flaten (eller linje/punkt for små former).</td>
+      <td>Flate</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>identifikasjon</td>
+      <td>Unik identifikasjon av objektet.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>datafangstdato</td>
+      <td>Når dataene ble samlet inn.</td>
+      <td>Date</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>tokt</td>
+      <td>Tokt eller prosjekt.</td>
+      <td>Character<wbr />String</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>landformtype</td>
+      <td>Type landform. Kodeliste må fylles inn.</td>
+      <td>Character<wbr />String</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
