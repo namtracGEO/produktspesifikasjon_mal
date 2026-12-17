@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Sedimentasjonsrate",
+    "description": "Modellert sedimentasjonsrate i de øverste 10 cm av havbunnsedimentene. Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet (rasteret) med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "sedimentasjonsrate",
+        "type": "Real",
+        "description": "Sedimentasjonsrate (enhet må fylles inn, for eksempel g/cm²/år eller mm/år).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "usikkerhet",
+        "type": "Real",
+        "description": "Usikkerhet i estimert rate (samme enhet).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Hvilken modellkjøring eller versjon rutenettet kommer fra.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]
