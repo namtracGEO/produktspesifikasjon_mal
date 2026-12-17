@@ -96,6 +96,13 @@
         "level": "dataset",
         "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
     }
   ],
   "dataQualitySection": {
@@ -134,6 +141,25 @@
         "deliveryFormat": [
           {
             "formatName": "GML"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: datamodell-utkast",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_mal/main/produktspesifikasjon/hi/bentisk-sekundaerproduksjon/datamodell-utkast/datamodell-utkast.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
           }
         ]
       }
@@ -177,16 +203,17 @@
     "om_produktet": 134,
     "formaal": 3,
     "bruksomraade": 36,
-    "omfang": 22,
+    "omfang": 45,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 24,
     "datafangst_og_produksjon": 430,
     "vedlikehold": 4,
     "presentasjon": 0,
-    "leveranse": 6,
+    "leveranse": 12,
     "metadata": 13,
-    "tilleggsinformasjon": 438
+    "tilleggsinformasjon": 438,
+    "datamodell": 126
   },
   "specificationContact": "Havforskningsinstituttet, [mona.maria.fuhrmann@hi.no](mailto:mona.maria.fuhrmann@hi.no)"
 }
