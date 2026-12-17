@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Fjelltopp",
+    "description": "Toppen av et undersjøisk fjell.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Fjelltoppens posisjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "fjellID",
+        "type": "CharacterString",
+        "description": "Identifikasjon, kobler toppen til fjellflaten.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "høyde",
+        "type": "Real",
+        "description": "Høyde over omkringliggende havbunn i meter.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dybde",
+        "type": "Real",
+        "description": "Dybde til toppen i meter.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "omkringliggendeTerreng",
+        "type": "CharacterString",
+        "description": "Beskrivelse av terrenget rundt (for eksempel kontinentalsokkel, skråning, dyphav).",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "sjøfjell",
+        "type": "Boolean",
+        "description": "Sann hvis høyden er over 1000 meter.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  },
+  {
+    "name": "UndersjøiskFjell",
+    "description": "Avgrensning av forhøyet terreng i målestokk 1:2 000 000.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "område",
+        "type": "Flate",
+        "description": "Fjellets utstrekning.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "fjellID",
+        "type": "CharacterString",
+        "description": "Identifikasjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "areal",
+        "type": "Real",
+        "description": "Areal i km².",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "form",
+        "type": "CharacterString",
+        "description": "Beskrivelse av formen.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]
