@@ -1,0 +1,242 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Sannsynlige forekomster av korallrev, antall pr. km2",
+  "format": "text/html",
+  "date": {
+    "creation": "2019-09-30",
+    "revision": "2019-09-30"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Markus Diesing",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "markus.diesing@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Sannsynlige forekomster av korallrev, antall pr. km2",
+    "abstract": "'Sannsynlige forekomster av korallrev' omfatter fire datasett, som er et resultat av automatisk klassifisering av høyoppløselige dybdedata. Datasettene viser sannsynlig utbredelse av korallrev. Datasettene dekker deler av Norskehavet fra kysten til eggakanten, fra Aktivneset i sør til Tromsøflaket i nord. 'Sannsynlige forekomster av korallrev, antall pr. km2' viser antall sannsynlige korallrev innenfor en rute på 1 kvadratkilometer. Områder uten sannsynlig utbredelse av korallrev er angitt med grå farge. 'Sannsynlige forekomster av korallrev, dekningskart' viser områder hvor det er gjort klassifisering ved hjelp av høyoppløselige dybdedata. Detaljnivået på datasettet tilsier bruk i målestokk 1:2 500 000 – 1:500 000. Datasettet vil ajourholdes og oppdateres fortløpende etter hvert som nye områder kartlegges.",
+    "purpose": {
+      "summary": "Formålet med disse kartene er å vise hvor det sannsynligvis finnes korallrev, basert på analyser av dybdedata, i områder hvor det hverken er gjort vitenskapelige observasjoner med foto eller video, eller fiskere har registrert korallbiter i f.eks. trål. Bruksområdet er innen forvaltning (f.eks. i forbindelse med forvaltningsplaner), petroleumsindustri (i forbindelse med installasjoner) og fiskeri (slik at fiskeriaktivitet som kan skade korallrevene unngås). Kartet gir en komplett oversikt over sannsynlig utbredelse av korallrev i områdene som er kartlagt, og er et nyttig verktøy for å vurdere behov for mer detaljert kartlegging eller tiltak i et område.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Bruksområdet er innen forvaltning (f.eks. i forbindelse med forvaltningsplaner), petroleumsindustri (i forbindelse med installasjoner) og fiskeri (slik at fiskeriaktivitet som kan skade korallrevene unngås). Kartet gir en komplett oversikt over sannsynlig utbredelse av korallrev i områdene som er kartlagt, og er et nyttig verktøy for å vurdere behov for mer detaljert kartlegging eller tiltak i et område."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "5000"
+    },
+    "supplementalInformation": "Detaljnivået på datasettet tilsier bruk i målestokk 1:2 500 000 – 1:500 000.",
+    "uniqueId": "https://data.geonorge.no/sosi/geologi/sannsylige_forekomster_korallrev_antall_km2",
+    "keyword": [
+      "korall",
+      "korallrev",
+      "rev",
+      "sannsynlig",
+      "forekomst",
+      "koralltetthet",
+      "kontinentalsokkel",
+      "marin",
+      "MAREANO",
+      "NGU",
+      "Norge digitalt",
+      "ØkologiskGrunnkart",
+      "fellesDatakatalog",
+      "Geologi",
+      "Kyst og fiskeri",
+      "Norge"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Detaljnivået på datasettet tilsier bruk i målestokk 1:2 500 000 – 1:500 000."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD) 2.0",
+        "licenseUrl": "https://data.norge.no/nlod/no/2.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Markus Diesing",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "markus.diesing@ngu.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Janne Grete Wesche",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "janne.wesche@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave  Lepland",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Aave.Lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "0.0",
+        "eastBoundLongitude": "20.0",
+        "southBoundLatitude": "62.0",
+        "northBoundLatitude": "84.0"
+      },
+      "geographicDescription": [
+        "Norge",
+        "Norsk kontinentalsokkel",
+        "Norskehavet"
+      ],
+      "temporalElement": {
+        "timePeriod": {
+          "beginPosition": "2019-08-17"
+        }
+      }
+    },
+    "date": {
+      "creation": "2019-09-30",
+      "publication": "2019-09-30",
+      "revision": "2019-09-30"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "71"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Korallrev over en viss størrelse danner haugformede strukturer på havbunnen. Disse kan gjenkjennes ved hjelp av høyoppløselige dybdedata. For å fremstille disse kartene er det gjort en klassifisering. Først er flere terrengparametre beregnet fra dybdedataene. Disse lagene er behandlet med objektbasert bildeanalyse, som deretter er kjørt gjennom statistisk prediksjon (Random Forest) og klassifisert. Pålitelighet (konfidens) for prediksjonen er beregnet ved hjelp av sannsynlighet for hvert objekt. Underveis er det brukt ekspertbasert gjenkjenning av korallrev (haugformer), og direkte observasjoner fra videofilming for å hjelpe og teste modelleringen. Datasettet produseres av NGU, men grunnlaget for tolkningene er data fra Norges geologiske undersøkelse, Statens kartverk, og Havforskningsinstituttet. Datagrunnlaget for tolkningen er dybdedata med 5 meters oppløsning. Dybdedataene er bearbeidet og analysert med eCognition, ArcGIS og R programvare. Datasettene Sannsynlig forekomst av korallrev er i vektorformat."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/register/versjoner/tegneregler/norges-geologiske-undersokelse/sannsynlige-forekomster-av-korallrev"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Egen nedlastningsside",
+          "deliveryService": {
+            "serviceEndpoint": "http://metadata.nmdc.no/metadata-api/landingpage/88612305795eb0370f62a4e116dadc05",
+            "serviceProperty": {
+              "type": "Egen nedlastningsside",
+              "value": "WWW:DOWNLOAD-1.0-http--download"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "Shape"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "WMS-tjeneste",
+          "deliveryService": {
+            "serviceEndpoint": "http://geo.ngu.no/mapserver/MarinSannsynligeKorallrevWMS?request=GetCapabilities&service=WMS",
+            "serviceProperty": {
+              "type": "WMS-tjeneste",
+              "value": "OGC:WMS"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XML"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-06-16",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Janne Grete Wesche",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "janne.wesche@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "41d7cdb7-aa1c-4bb5-af22-8b95cb51f762",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/41d7cdb7-aa1c-4bb5-af22-8b95cb51f762"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/norges-geologiske-undersokelse/sannsynlige-forekomster-av-korallrev-felles"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/sannsynlige-forekomster-av-korallrev"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 189,
+    "formaal": 95,
+    "bruksomraade": 57,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 132,
+    "vedlikehold": 4,
+    "presentasjon": 2,
+    "leveranse": 12,
+    "metadata": 18,
+    "tilleggsinformasjon": 17,
+    "datamodell": 53
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [markus.diesing@ngu.no](mailto:markus.diesing@ngu.no)"
+}

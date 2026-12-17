@@ -1,0 +1,44 @@
+[
+  {
+    "name": "AkkumulasjonsrateOrganiskKarbon",
+    "description": "Modellert akkumulasjonsrate for organisk karbon i havbunnsedimentene. NB: SOSI-PS for datasettet finnes i registeret (NGU). Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "akkumulasjonsrate",
+        "type": "Real",
+        "description": "Gram karbon per kvadratmeter per år (enhet må bekreftes).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "usikkerhet",
+        "type": "Real",
+        "description": "Usikkerhet i estimatet.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Modellkjøring eller versjon.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

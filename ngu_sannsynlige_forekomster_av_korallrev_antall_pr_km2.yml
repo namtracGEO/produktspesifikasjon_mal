@@ -1,0 +1,9 @@
+metadataId: 41d7cdb7-aa1c-4bb5-af22-8b95cb51f762
+output_directory: produktspesifikasjon/ngu
+product_slug: sannsynlige-forekomster-av-korallrev-antall-pr-km2
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sannsynlige-forekomster-av-korallrev-antall-pr-km2/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

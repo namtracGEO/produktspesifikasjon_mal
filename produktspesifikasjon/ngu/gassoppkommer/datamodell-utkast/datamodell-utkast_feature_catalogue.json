@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Gassoppkomme",
+    "description": "Sted der gass siver ut fra havbunnen.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Posisjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "identifikasjon",
+        "type": "CharacterString",
+        "description": "Unik identifikasjon av objektet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "description": "Når dataene ble samlet inn.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "observasjonsmetode",
+        "type": "CharacterString",
+        "description": "Hvordan oppkommet er påvist.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        },
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "ekkolodd (vannkolonne)",
+              "label": "ekkolodd (vannkolonne)"
+            },
+            {
+              "value": "video",
+              "label": "video"
+            },
+            {
+              "value": "annet",
+              "label": "annet"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        }
+      },
+      {
+        "name": "dybde",
+        "type": "Real",
+        "description": "Dybde i meter.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

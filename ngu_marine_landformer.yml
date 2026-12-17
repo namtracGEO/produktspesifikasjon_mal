@@ -1,0 +1,9 @@
+metadataId: 5e8d9286-4d94-4e95-8546-2ef4b891c007
+output_directory: produktspesifikasjon/ngu
+product_slug: marine-landformer
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/marine-landformer/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

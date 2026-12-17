@@ -1,0 +1,9 @@
+metadataId: 901afb33-8897-40fb-80a5-f4e4e799ae68
+output_directory: produktspesifikasjon/ngu
+product_slug: bunnfellingsomrader
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/bunnfellingsomrader/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

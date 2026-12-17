@@ -1,0 +1,9 @@
+metadataId: 0947f0ef-8c0e-472f-8652-b4e5108a213b
+output_directory: produktspesifikasjon/ngu
+product_slug: gassoppkommer
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/gassoppkommer/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

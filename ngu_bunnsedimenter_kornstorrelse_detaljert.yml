@@ -1,0 +1,9 @@
+metadataId: 79f0f17d-9f62-456d-b1a9-2a8c754c51c4
+output_directory: produktspesifikasjon/ngu
+product_slug: bunnsedimenter-kornstorrelse-detaljert
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/bunnsedimenter-kornstorrelse-detaljert/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

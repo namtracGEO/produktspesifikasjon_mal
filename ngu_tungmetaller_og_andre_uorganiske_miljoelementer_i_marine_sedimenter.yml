@@ -1,0 +1,9 @@
+metadataId: 130c7eea-1575-4dff-aa33-e754c577b9bc
+output_directory: produktspesifikasjon/ngu
+product_slug: tungmetaller-og-andre-uorganiske-miljoelementer-i-marine-sedimenter
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/tungmetaller-og-andre-uorganiske-miljoelementer-i-marine-sedimenter/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

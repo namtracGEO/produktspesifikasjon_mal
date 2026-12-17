@@ -1,0 +1,9 @@
+metadataId: 5c11618a-6721-4af7-849e-557700bd97e2
+output_directory: produktspesifikasjon/ngu
+product_slug: grunn-gass-regionalt
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/grunn-gass-regionalt/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

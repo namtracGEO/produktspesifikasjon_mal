@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Sedimentanalyse",
+    "description": "Analyse av organiske miljøgifter i en sedimentprøve.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Prøvestedet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "identifikasjon",
+        "type": "CharacterString",
+        "description": "Unik identifikasjon av objektet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "description": "Når dataene ble samlet inn.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "prøvenummer",
+        "type": "CharacterString",
+        "description": "Prøvens identifikasjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dybdeIKjerne",
+        "type": "Real",
+        "description": "Dybde i kjernen (cm) prøven er tatt fra.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "parameter",
+        "type": "CharacterString",
+        "description": "Analysert stoff (organiske miljøgifter). Kodeliste må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "verdi",
+        "type": "Real",
+        "description": "Målt verdi.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "enhet",
+        "type": "CharacterString",
+        "description": "Enhet for verdien (for eksempel mg/kg tørrvekt).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "analysemetode",
+        "type": "CharacterString",
+        "description": "Analysemetode.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

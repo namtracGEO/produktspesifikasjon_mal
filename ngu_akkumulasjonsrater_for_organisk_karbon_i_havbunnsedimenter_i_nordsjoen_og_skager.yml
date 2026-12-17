@@ -1,0 +1,9 @@
+metadataId: 09c0ff4d-435b-43bc-b0d3-650716d3f1d1
+output_directory: produktspesifikasjon/ngu
+product_slug: akkumulasjonsrater-for-organisk-karbon-i-havbunnsedimenter-i-nordsjoen-og-skager
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/akkumulasjonsrater-for-organisk-karbon-i-havbunnsedimenter-i-nordsjoen-og-skager/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

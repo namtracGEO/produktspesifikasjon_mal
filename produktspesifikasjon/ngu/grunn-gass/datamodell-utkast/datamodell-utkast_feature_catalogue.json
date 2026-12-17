@@ -1,0 +1,80 @@
+[
+  {
+    "name": "GrunnGass",
+    "description": "Grunn gass: områder med indikasjoner på gass i grunne sedimenter.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "område",
+        "type": "Flate",
+        "description": "Flaten.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "identifikasjon",
+        "type": "CharacterString",
+        "description": "Unik identifikasjon av objektet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "description": "Når dataene ble samlet inn.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "gasstype",
+        "type": "CharacterString",
+        "description": "Bør bruke SOSI-kodelisten «GrunnGass» (Geologi – Løsmasse i register.geonorge.no/sosi-kodelister). Verdiene er ikke hentet inn ennå.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "målestokk",
+        "type": "CharacterString",
+        "description": "Kartleggingsnivå.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        },
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "oversikt",
+              "label": "oversikt"
+            },
+            {
+              "value": "regionalt",
+              "label": "regionalt"
+            },
+            {
+              "value": "detaljert",
+              "label": "detaljert"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        }
+      }
+    ]
+  }
+]

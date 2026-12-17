@@ -1,0 +1,381 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Bunnsedimenter (dannelse), regionalt",
+  "format": "text/html",
+  "date": {
+    "revision": "2026-10-26"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Reidulv Bøe",
+    "organizationName": "Norges geologiske undersøkelse",
+    "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+    "electronicMailAddress": "Reidulv.Boe@ngu.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Bunnsedimenter (dannelse), regionalt",
+    "abstract": "Datasettet viser bunnsedimenter i havbunnens øvre del (1-2 m under sjøbunnen), klassifisert etter jordartstype. Jordart som egenskap beskriver løsmassenens dannelsesmåte. Dette kartet skal da tilsvare et kvartærgeologisk kart. Dataene dekker deler av Norsk kontinentalsokkel i Barentshavet, Norskehavet, Nordsjøen og i Skagerrak, og er digitalisert med tanke på presentasjon i målestokk 1:100 000 - 1:250 000 (regional kartlegging).",
+    "purpose": {
+      "summary": "Kunnskap om løsmassene er nødvendig for å forstå prosesser i det marine miljøet, og kunnskap om fordeling av løsmasser er viktig for en best mulig forvaltning av havområder og ressurser.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Datasettet kan anvendes som underlag i overordnet areal- og miljøplanlegging. Datasettet kan også benyttes som underlag i forbindelse med planlegging av undersøkelser innen f.eks. sårbarhetsanalyse, habitatskartlegging osv."
+      }
+    },
+    "topicCategory": [
+      "Geovitenskapelig informasjon"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "equivalentScale": "100000"
+    },
+    "supplementalInformation": "Kartlegging av løsmasser i sjøen er basert på forskjellige målemetoder, men refleksjonsseismikk og prøvetaking av sjøbunnen er vanlige maringeologiske kartleggingsmetoder som også er benyttet i kartleggingen av disse områdene.",
+    "uniqueId": "https://data.geonorge.no/sosi/geologi/bunnsediment_dannelse_region",
+    "keyword": [
+      "avsetning",
+      "sediment",
+      "bart fjell",
+      "bunntyper",
+      "ekkolodd",
+      "geologi",
+      "habitat",
+      "hav",
+      "havbunn",
+      "løsmasser",
+      "MAREANO",
+      "marin",
+      "maringeologi",
+      "multistråleekkolodd",
+      "overflatesediment",
+      "undervanns",
+      "sjøbunn",
+      "kartlegging",
+      "natur",
+      "naturtype",
+      "prosesser",
+      "jordart",
+      "kvartære sedimenter",
+      "glasimarin",
+      "morene",
+      "skredavsetning",
+      "løsmasseskred",
+      "suspensjonsavsetning",
+      "bunnstrøm",
+      "Havområder",
+      "Inspire",
+      "Norge digitalt",
+      "geodataloven",
+      "ØkologiskGrunnkart",
+      "fellesDatakatalog",
+      "NGU",
+      "LosmasseFlate",
+      "LosmasseGrense",
+      "GeolAvgrLinje",
+      "losmassetype",
+      "geolPavisningstype",
+      "geolPavisningstypeNavn"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Detaljnivået på datasettet tilsier bruk innenfor kartmålestokken: 1:100.000 - 1:500.000"
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Norsk lisens for offentlige data (NLOD)",
+        "licenseUrl": "http://data.norge.no/nlod/no/1.0"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Reidulv Bøe",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Reidulv.Boe@ngu.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "Janne Grete Wesche",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "metadataansvarlig@ngu.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Aave Lepland",
+        "organizationName": "Norges geologiske undersøkelse",
+        "electronicMailAddress": "Aave.Lepland@ngu.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "2.0",
+        "eastBoundLongitude": "33.0",
+        "southBoundLatitude": "57.0",
+        "northBoundLatitude": "81.0"
+      },
+      "geographicDescription": [
+        "Norge",
+        "Barentshavet",
+        "Norskehavet",
+        "Nordsjøen",
+        "Skagerrak"
+      ]
+    },
+    "date": {
+      "revision": "2026-10-26"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:32632",
+        "name": "WGS84 UTM sone 32, 2d"
+      },
+      {
+        "code": "EPSG:32633",
+        "name": "WGS84 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:32635",
+        "name": "WGS84 UTM sone 35, 2d"
+      },
+      {
+        "code": "EPSG:4326",
+        "name": "WGS84 Geografisk"
+      },
+      {
+        "code": "EPSG:25832",
+        "name": "EUREF89 UTM sone 32, 2d"
+      },
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:25835",
+        "name": "EUREF89 UTM sone 35, 2d"
+      },
+      {
+        "code": "EPSG:32632",
+        "name": "WGS84 UTM sone 32, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "COMMISSION REGULATION (EU) No 1089/2010 of 23 November 2010 implementing Directive 2007/2/EC of the European Parliament and of the Council as regards interoperability of spatial data sets and services",
+        "descriptiveResult": "Datasettet følger norsk spesifikasjon"
+      },
+      {
+        "nameOfMeasure": "SOSI produktspesifikasjon: Bunnsedimenter dannelse",
+        "descriptiveResult": "Dataene er ikke vurdert iht produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Sosi applikasjonsskjema",
+        "descriptiveResult": "SOSI-filer er ikke vurdert i henhold til applikasjonsskjema"
+      },
+      {
+        "nameOfMeasure": "Sosi applikasjonsskjema",
+        "descriptiveResult": "GML-filer er ikke vurdert i henhold til applikasjonsskjema"
+      },
+      {
+        "nameOfMeasure": "Prosentvis dekning i forhold til datasettets utstrekning",
+        "measureDescription": "Datasettets faktiske kartlagte areal i forhold til datasettets spesifiserte utstrekning",
+        "result": "10"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "96"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Datasettet er tolket og digitalisert av NGU, men grunnlaget for tolkninger er data fra Norges geologiske undersøkelse (NGU), Statens kartverk sjødivisjonen (SKS), Havforskningsinstituttet (HI), Forsvarets Forskningsinstitutt (FFI). Datatemaet Bunnsedimenter (dannelse) er basert på kornstørrelsesdata, tolkning av video og prøver av sjøbunnen, tolkning av digitale reflektivitetsdata, samt tolkning av digitale seismiske data. Detaljerte vanndypsdata har inngått som støtte i tolkningen. Dataene er digitalisert og tilrettelagt vha. ArcGIS verktøy. Metodikken er beskrevet i egenskapsfeltene Målemetode og Geopåvisningtype."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/bunnsedimenter-dannelse"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Egen nedlastningsside",
+          "deliveryService": {
+            "serviceEndpoint": "http://geo.ngu.no/download/order?dataset=703",
+            "serviceProperty": {
+              "type": "Egen nedlastningsside",
+              "value": "WWW:DOWNLOAD-1.0-http--download"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "Shape"
+          },
+          {
+            "formatName": "SOSI"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/capabilities/c7ee3b10-9383-49ef-a46c-087ddb1735bb",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "GML"
+          },
+          {
+            "formatName": "SOSI"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.ngu.no/api/atom/c7ee3b10-9383-49ef-a46c-087ddb1735bb",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "FGDB"
+          },
+          {
+            "formatName": "GML"
+          },
+          {
+            "formatName": "SOSI"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Marine bunnsedimenter WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://geo.ngu.no/mapserver/MarinBunnsedimenterWMS/?request=getcapabilities&service=wms&version=1.3.0",
+            "serviceProperty": {
+              "type": "Marine bunnsedimenter WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "png",
+            "version": "1.0"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-15",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Norges geologiske undersøkelse",
+      "individualName": "Janne Grete Wesche",
+      "logo": "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png",
+      "electronicMailAddress": "metadataansvarlig@ngu.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "c7ee3b10-9383-49ef-a46c-087ddb1735bb",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/c7ee3b10-9383-49ef-a46c-087ddb1735bb"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.ngu.no/emne/dannelse-av-bunnsedimenter"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/bunnsedimenter-dannelse-regionalt"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://mareano.no/tema/dannelse_av_bunnesedimenter"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 10,
+    "om_produktet": 158,
+    "formaal": 30,
+    "bruksomraade": 27,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 45,
+    "datakvalitet": 105,
+    "datafangst_og_produksjon": 75,
+    "vedlikehold": 4,
+    "presentasjon": 2,
+    "leveranse": 38,
+    "metadata": 18,
+    "tilleggsinformasjon": 35,
+    "datamodell": 87
+  },
+  "specificationContact": "Norges geologiske undersøkelse, [Reidulv.Boe@ngu.no](mailto:Reidulv.Boe@ngu.no)"
+}

@@ -1,0 +1,9 @@
+metadataId: 79b687ac-7eba-4432-97e2-04dcbc98ccd6
+output_directory: produktspesifikasjon/ngu
+product_slug: bunnsedimenter-dannelse-oversikt
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/bunnsedimenter-dannelse-oversikt/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

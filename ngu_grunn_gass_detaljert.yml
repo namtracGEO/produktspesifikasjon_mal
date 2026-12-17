@@ -1,0 +1,9 @@
+metadataId: 40b986b6-aff3-47b6-8b01-d989332f83cf
+output_directory: produktspesifikasjon/ngu
+product_slug: grunn-gass-detaljert
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/grunn-gass-detaljert/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

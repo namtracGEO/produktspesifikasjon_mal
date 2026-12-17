@@ -1,0 +1,9 @@
+metadataId: 7ddb1b9d-08f5-41d0-9d73-48a98d961a2e
+output_directory: produktspesifikasjon/ngu
+product_slug: marine-sedimentasjonsmiljo-regional
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/marine-sedimentasjonsmiljo-regional/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

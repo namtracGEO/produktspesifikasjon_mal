@@ -1,0 +1,9 @@
+metadataId: c7ee3b10-9383-49ef-a46c-087ddb1735bb
+output_directory: produktspesifikasjon/ngu
+product_slug: bunnsedimenter-dannelse-regionalt
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/bunnsedimenter-dannelse-regionalt/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'
