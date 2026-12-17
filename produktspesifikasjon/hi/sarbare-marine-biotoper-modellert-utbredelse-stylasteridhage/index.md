@@ -1,6 +1,6 @@
 ---
 title: "Sårbare marine biotoper – modellert utbredelse Stylasteridhage"
-updated: "2026-12-16"
+updated: "2026-12-17"
 organization: "Havforskningsinstituttet"
 logo: "https://register.geonorge.no/data/organizations/971349077_hi_liten.png"
 ---
@@ -27,7 +27,7 @@ Barentshavet, Norskehavet, Nordsjøen, Skagerrak
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 16.12.2026<br>
-> **Endret dato:** 16.12.2026<br>
+> **Endret dato:** 17.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)
 
@@ -77,6 +77,26 @@ Brukeren anbefales å sjekke modellens nøyaktighetsmålinger nøye (se nedenfor
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
+### Datamodell (utkast)
+
+**Nivå**: dataset
+
+**Nivåbeskrivelse**: Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.
+
+## Datainnhold og struktur
+
+
+
+### Datamodell - Datamodell (utkast)
+
+
+
+<a href="datamodell-utkast/datamodell-utkast_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-utkast/datamodell-utkast_feature_catalogue.png" alt="Datamodell Datamodell (utkast)" style="max-width: 100%; height: auto;" /></a>
+
+
+
+➡️ [Se full datamodell for omfang "Datamodell (utkast)" (diagram per pakke og objektkatalog)](datamodell-utkast/objektkatalog.html)
+
 ## Referansesystem
 
 | EPSG-kode | Navn på referansesystem |
@@ -117,7 +137,7 @@ Validation uses both internal and external approaches. Internal validation repor
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 15.12.2026
+**Metadatadato**: 16.12.2026
 
 **språk**: nor
 
