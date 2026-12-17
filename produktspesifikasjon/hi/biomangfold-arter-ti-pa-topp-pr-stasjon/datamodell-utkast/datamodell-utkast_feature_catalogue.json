@@ -1,0 +1,89 @@
+[
+  {
+    "name": "TiPåToppStasjon",
+    "description": "Stasjon med de ti mest dominerende artene per redskap, vist som kumulativ antall individ og kumulativ våtvekt i prosent.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Stasjonens posisjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "cruise_no",
+        "type": "Integer",
+        "description": "Toktnummer.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "refstation",
+        "type": "Integer",
+        "description": "Referansestasjon (stasjonsnummer).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "Latitude",
+        "type": "Real",
+        "description": "Breddegrad i desimalgrader.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "Longitude",
+        "type": "Real",
+        "description": "Lengdegrad i desimalgrader.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "POINT_X",
+        "type": "Real",
+        "description": "X-koordinat (projisert). Koordinatsystem må oppgis.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "POINT_Y",
+        "type": "Real",
+        "description": "Y-koordinat (projisert). Koordinatsystem må oppgis.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "redskap",
+        "type": "CharacterString",
+        "description": "Redskapet listen gjelder for.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "faktaark",
+        "type": "URI",
+        "description": "Lenke til den klikkbare pdf-filen for stasjonen.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

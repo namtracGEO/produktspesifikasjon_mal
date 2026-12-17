@@ -93,6 +93,13 @@
         "level": "dataset",
         "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
     }
   ],
   "dataQualitySection": {
@@ -202,7 +209,7 @@
     "om_produktet": 75,
     "formaal": 0,
     "bruksomraade": 20,
-    "omfang": 22,
+    "omfang": 45,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 24,
@@ -211,7 +218,8 @@
     "presentasjon": 0,
     "leveranse": 46,
     "metadata": 14,
-    "tilleggsinformasjon": 2
+    "tilleggsinformasjon": 2,
+    "datamodell": 111
   },
   "specificationContact": "Havforskningsinstituttet, [paal.mortensen@hi.no](mailto:paal.mortensen@hi.no)"
 }
