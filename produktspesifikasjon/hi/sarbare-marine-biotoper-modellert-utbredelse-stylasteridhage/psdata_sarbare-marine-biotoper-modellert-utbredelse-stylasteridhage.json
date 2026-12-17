@@ -95,6 +95,13 @@
         "level": "dataset",
         "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
     }
   ],
   "referenceSystemSection": {
@@ -175,7 +182,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-15",
+    "metadataDate": "2026-12-16",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -210,7 +217,7 @@
     "om_produktet": 172,
     "formaal": 28,
     "bruksomraade": 93,
-    "omfang": 22,
+    "omfang": 45,
     "datainnhold_og_struktur": 0,
     "referansesystem": 12,
     "datakvalitet": 24,
@@ -219,7 +226,8 @@
     "presentasjon": 0,
     "leveranse": 16,
     "metadata": 13,
-    "tilleggsinformasjon": 21
+    "tilleggsinformasjon": 21,
+    "datamodell": 97
   },
   "specificationContact": "Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)"
 }
