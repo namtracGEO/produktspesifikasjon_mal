@@ -1,0 +1,49 @@
+[
+  {
+    "name": "SannsynligKorallrevPålitelighet",
+    "description": "Flate med sannsynlig korallrev, der påliteligheten til den automatiske klassifiseringen er angitt.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "område",
+        "type": "Flate",
+        "description": "Flaten med sannsynlig korallrev.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "pålitelighet",
+        "type": "CharacterString",
+        "description": "Påliteligheten til klassifiseringen.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "høy",
+              "label": "høy"
+            },
+            {
+              "value": "lav",
+              "label": "lav"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "forekomstID",
+        "type": "CharacterString",
+        "description": "Identifikasjon av forekomsten.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]
