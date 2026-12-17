@@ -107,6 +107,13 @@
         "level": "dataset",
         "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
     }
   ],
   "dataQualitySection": {
@@ -201,7 +208,7 @@
     "om_produktet": 116,
     "formaal": 15,
     "bruksomraade": 30,
-    "omfang": 22,
+    "omfang": 45,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 24,
@@ -210,7 +217,8 @@
     "presentasjon": 2,
     "leveranse": 17,
     "metadata": 18,
-    "tilleggsinformasjon": 21
+    "tilleggsinformasjon": 21,
+    "datamodell": 109
   },
   "specificationContact": "Norges geologiske undersøkelse, [Odd.Harald.Selboskar@NGU.NO](mailto:Odd.Harald.Selboskar@NGU.NO)"
 }
