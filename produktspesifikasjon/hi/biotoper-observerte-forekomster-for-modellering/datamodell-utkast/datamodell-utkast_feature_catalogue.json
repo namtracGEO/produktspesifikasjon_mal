@@ -1,0 +1,185 @@
+[
+  {
+    "name": "ObservertBiotop",
+    "description": "Observert forekomst av en biotop fra videotransekt, kvalitetssikret i felt og reanalysert på land. NB: Metadata sier 45 biotoper, men tegnforklaringen i tjenesten har 27 verdier. Fagperson må avklare hele listen.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Observasjonens posisjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "SampID",
+        "type": "CharacterString",
+        "description": "Identifikasjon av prøven/videosekvensen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "Biotope",
+        "type": "CharacterString",
+        "description": "Biotopen som er observert.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "Dyphavsrørormsamfunn",
+              "label": "Dyphavsrørormsamfunn"
+            },
+            {
+              "value": "Fjærformet rovsvampsamfunn",
+              "label": "Fjærformet rovsvampsamfunn"
+            },
+            {
+              "value": "Muddersjørose samfunn",
+              "label": "Muddersjørose samfunn"
+            },
+            {
+              "value": "Brunpølsesamfunn",
+              "label": "Brunpølsesamfunn"
+            },
+            {
+              "value": "Gravende anemoner og stilksvamp samfunn",
+              "label": "Gravende anemoner og stilksvamp samfunn"
+            },
+            {
+              "value": "Sylindersjørosehage",
+              "label": "Sylindersjørosehage"
+            },
+            {
+              "value": "Spredte rovsvamper",
+              "label": "Spredte rovsvamper"
+            },
+            {
+              "value": "Eggsvamphage",
+              "label": "Eggsvamphage"
+            },
+            {
+              "value": "Begerkorallhage",
+              "label": "Begerkorallhage"
+            },
+            {
+              "value": "Korallrev",
+              "label": "Korallrev"
+            },
+            {
+              "value": "Sjøtannormbunn",
+              "label": "Sjøtannormbunn"
+            },
+            {
+              "value": "Skorpesvampteppe forekomst",
+              "label": "Skorpesvampteppe forekomst"
+            },
+            {
+              "value": "Svampskog",
+              "label": "Svampskog"
+            },
+            {
+              "value": "Bunn med spredte hardbunnssvamper",
+              "label": "Bunn med spredte hardbunnssvamper"
+            },
+            {
+              "value": "Vorteanemoner og skorpesvamptepper",
+              "label": "Vorteanemoner og skorpesvamptepper"
+            },
+            {
+              "value": "Huletangloppebunn",
+              "label": "Huletangloppebunn"
+            },
+            {
+              "value": "Blomkålkorallhage",
+              "label": "Blomkålkorallhage"
+            },
+            {
+              "value": "Vorteanemoner og blomkålkoraller",
+              "label": "Vorteanemoner og blomkålkoraller"
+            },
+            {
+              "value": "Ostursvamphage",
+              "label": "Ostursvamphage"
+            },
+            {
+              "value": "Kalkskorpeteppe",
+              "label": "Kalkskorpeteppe"
+            },
+            {
+              "value": "Rørormsamfunn",
+              "label": "Rørormsamfunn"
+            },
+            {
+              "value": "Sjøfjærsamfunn",
+              "label": "Sjøfjærsamfunn"
+            },
+            {
+              "value": "Smårørormsamfunn",
+              "label": "Smårørormsamfunn"
+            },
+            {
+              "value": "Sjøliljehage",
+              "label": "Sjøliljehage"
+            },
+            {
+              "value": "Lampeskjermsvamphage",
+              "label": "Lampeskjermsvamphage"
+            },
+            {
+              "value": "Ankersvamphage",
+              "label": "Ankersvamphage"
+            },
+            {
+              "value": "Spredte krypende bunndyr",
+              "label": "Spredte krypende bunndyr"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "tjenesten (WFS + tegnforklaring)"
+        }
+      },
+      {
+        "name": "Description",
+        "type": "CharacterString",
+        "description": "Beskrivelse av biotopen.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "Longitude",
+        "type": "Real",
+        "description": "Lengdegrad i desimalgrader.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "Latitude",
+        "type": "Real",
+        "description": "Breddegrad i desimalgrader.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      },
+      {
+        "name": "Depth",
+        "type": "Integer",
+        "description": "Dybde i meter.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (WFS kart.hi.no)"
+        }
+      }
+    ]
+  }
+]

@@ -100,6 +100,13 @@
         "level": "dataset",
         "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
     }
   ],
   "referenceSystemSection": {
@@ -297,7 +304,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-15",
+    "metadataDate": "2026-12-16",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -328,7 +335,7 @@
     "om_produktet": 90,
     "formaal": 7,
     "bruksomraade": 28,
-    "omfang": 22,
+    "omfang": 45,
     "datainnhold_og_struktur": 0,
     "referansesystem": 24,
     "datakvalitet": 24,
@@ -337,7 +344,8 @@
     "presentasjon": 0,
     "leveranse": 63,
     "metadata": 13,
-    "tilleggsinformasjon": 4
+    "tilleggsinformasjon": 4,
+    "datamodell": 201
   },
   "specificationContact": "Havforskningsinstituttet, [rebecca.ross@hi.no](mailto:rebecca.ross@hi.no)"
 }
