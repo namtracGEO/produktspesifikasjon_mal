@@ -2,3 +2,8 @@ metadataId: 72773d9f-a804-4023-aca7-bbff7ffda2f0
 output_directory: produktspesifikasjon/ngu
 product_slug: sannsynlige-forekomster-av-korallrev-palitelighet
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sannsynlige-forekomster-av-korallrev-palitelighet/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

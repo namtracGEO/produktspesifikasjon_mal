@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Videolinje",
+    "description": "Linje med videoopptak fra havbunnen, gjort med sleperigg eller miniubåt (ROV).\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "senterlinje",
+        "type": "Kurve",
+        "description": "Linjen opptaket følger.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "linjeID",
+        "type": "CharacterString",
+        "description": "Identifikasjon av videolinjen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "metode",
+        "type": "CharacterString",
+        "description": "Utstyr brukt.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "sleperigg",
+              "label": "sleperigg"
+            },
+            {
+              "value": "ROV",
+              "label": "ROV"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dato",
+        "type": "Date",
+        "description": "Dato for opptaket.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "eier",
+        "type": "CharacterString",
+        "description": "Hvem som eier dataene (NGU eller ekstern).",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

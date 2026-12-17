@@ -1,0 +1,44 @@
+[
+  {
+    "name": "SannsynligKorallrev",
+    "description": "Omriss av sannsynlig korallrev funnet ved automatisk klassifisering av høyoppløselige dybdedata.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "område",
+        "type": "Flate",
+        "description": "Omrisset av forekomsten.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "forekomstID",
+        "type": "CharacterString",
+        "description": "Identifikasjon av forekomsten.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "klassifiseringsdato",
+        "type": "Date",
+        "description": "Når klassifiseringen ble gjort.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dybdedatagrunnlag",
+        "type": "CharacterString",
+        "description": "Hvilke dybdedata klassifiseringen bygger på.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

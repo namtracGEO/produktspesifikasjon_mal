@@ -1,0 +1,97 @@
+[
+  {
+    "name": "SeismiskLinje",
+    "description": "Linje der det er samlet inn 2D-seismikk eller sedimentekkolodddata.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "senterlinje",
+        "type": "Kurve",
+        "description": "Linjen som er målt.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "linjenavn",
+        "type": "CharacterString",
+        "description": "Navn eller nummer på linjen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "år",
+        "type": "Integer",
+        "description": "Innsamlingsår.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "utstyr",
+        "type": "CharacterString",
+        "description": "Kilde/instrument.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "sparker",
+              "label": "sparker"
+            },
+            {
+              "value": "boomer",
+              "label": "boomer"
+            },
+            {
+              "value": "luftkanon",
+              "label": "luftkanon"
+            },
+            {
+              "value": "sedimentekkolodd",
+              "label": "sedimentekkolodd"
+            },
+            {
+              "value": "annet",
+              "label": "annet"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "institusjon",
+        "type": "CharacterString",
+        "description": "Hvem som samlet inn (NGU, Mareano, IKU m.fl.).",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "digitalt",
+        "type": "Boolean",
+        "description": "Sann hvis dataene finnes digitalt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

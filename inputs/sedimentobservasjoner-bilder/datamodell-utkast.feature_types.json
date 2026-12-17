@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Sedimentbilde",
+    "description": "Lokalitet med bilde av prøvemateriale eller av havbunnen.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Hvor bildet er tatt.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "bildeID",
+        "type": "CharacterString",
+        "description": "Identifikasjon av bildet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "bildetype",
+        "type": "CharacterString",
+        "description": "Hva bildet viser.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "prøvemateriale",
+              "label": "prøvemateriale"
+            },
+            {
+              "value": "havbunn",
+              "label": "havbunn"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "stasjon",
+        "type": "CharacterString",
+        "description": "Stasjon eller prøvenummer.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dato",
+        "type": "Date",
+        "description": "Dato for bildet.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dybde",
+        "type": "Real",
+        "description": "Dybde i meter.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "institusjon",
+        "type": "CharacterString",
+        "description": "Hvem som har samlet inn.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "bildelenke",
+        "type": "URI",
+        "description": "Lenke til bildet.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

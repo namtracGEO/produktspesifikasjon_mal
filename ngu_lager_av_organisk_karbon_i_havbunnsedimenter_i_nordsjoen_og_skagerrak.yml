@@ -2,3 +2,8 @@ metadataId: c82729a3-9e96-49d6-9cd9-468b7e73f6ac
 output_directory: produktspesifikasjon/ngu
 product_slug: lager-av-organisk-karbon-i-havbunnsedimenter-i-nordsjoen-og-skagerrak
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/lager-av-organisk-karbon-i-havbunnsedimenter-i-nordsjoen-og-skagerrak/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'
