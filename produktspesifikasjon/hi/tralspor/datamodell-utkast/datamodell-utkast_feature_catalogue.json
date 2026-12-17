@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Trålspor",
+    "description": "Spor etter bunntråling sett på video eller i dybdedata.\n\nUTKAST: forslag laget fra metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "senterlinje",
+        "type": "Kurve",
+        "description": "Sporet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "identifikasjon",
+        "type": "CharacterString",
+        "description": "Unik identifikasjon av objektet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "description": "Når dataene ble samlet inn.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tetthet",
+        "type": "CharacterString",
+        "description": "Tetthet av spor.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        },
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "ingen",
+              "label": "ingen"
+            },
+            {
+              "value": "få",
+              "label": "få"
+            },
+            {
+              "value": "mange",
+              "label": "mange"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        }
+      }
+    ]
+  }
+]
