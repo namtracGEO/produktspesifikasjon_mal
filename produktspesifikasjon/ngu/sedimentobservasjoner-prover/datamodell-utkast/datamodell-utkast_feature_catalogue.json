@@ -1,0 +1,119 @@
+[
+  {
+    "name": "Sedimentprøve",
+    "description": "Lokalitet på havbunnen undersøkt med sedimentprøvetaking.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Prøvestedet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "prøvenummer",
+        "type": "CharacterString",
+        "description": "Identifikasjon av prøven.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "redskap",
+        "type": "CharacterString",
+        "description": "Prøvetakingsutstyr.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "grabb",
+              "label": "grabb"
+            },
+            {
+              "value": "multicorer",
+              "label": "multicorer"
+            },
+            {
+              "value": "gravitasjonskjerne",
+              "label": "gravitasjonskjerne"
+            },
+            {
+              "value": "stempelkjerne",
+              "label": "stempelkjerne"
+            },
+            {
+              "value": "boxcorer",
+              "label": "boxcorer"
+            },
+            {
+              "value": "annet",
+              "label": "annet"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tokt",
+        "type": "CharacterString",
+        "description": "Tokt eller prosjekt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dato",
+        "type": "Date",
+        "description": "Dato for prøvetakingen.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "dybde",
+        "type": "Real",
+        "description": "Vanndyp i meter.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "kjernelengde",
+        "type": "Real",
+        "description": "Lengde på prøven i cm.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "institusjon",
+        "type": "CharacterString",
+        "description": "Hvem som tok prøven (NGU eller annen institusjon).",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "bunntype",
+        "type": "CharacterString",
+        "description": "Kornstørrelse/bunntype. Bør bruke SOSI-kodelisten SedKornstørrelse (Geologi – Løsmasse).",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

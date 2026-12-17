@@ -2,3 +2,8 @@ metadataId: a7cb6545-b8ae-411b-b4e8-4808863dfa74
 output_directory: produktspesifikasjon/ngu
 product_slug: sedimentasjonsrater-i-havbunnsedimenter-i-nordsjoen-og-skagerrak
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/sedimentasjonsrater-i-havbunnsedimenter-i-nordsjoen-og-skagerrak/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

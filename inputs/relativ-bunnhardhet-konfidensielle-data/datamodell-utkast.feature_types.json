@@ -1,0 +1,35 @@
+[
+  {
+    "name": "RelativBunnhardhet",
+    "description": "Reflektivitetsstyrke (backscatter) fra sjøbunnen. Sterk refleksjon tyder på hard bunn, svak på bløt bunn. Konfidensielle data. Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet (rasteret) med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "reflektivitet",
+        "type": "Real",
+        "description": "Relativ reflektivitetsstyrke (enhet og skala må fylles inn, for eksempel dB eller 0–255).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Hvilken modellkjøring eller versjon rutenettet kommer fra.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

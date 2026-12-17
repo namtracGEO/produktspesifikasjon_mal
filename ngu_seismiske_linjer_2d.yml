@@ -2,3 +2,8 @@ metadataId: a8390c01-62a7-4582-9b77-f42c51656107
 output_directory: produktspesifikasjon/ngu
 product_slug: seismiske-linjer-2d
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/seismiske-linjer-2d/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

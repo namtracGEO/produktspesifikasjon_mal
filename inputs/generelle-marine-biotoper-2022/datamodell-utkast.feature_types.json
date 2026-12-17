@@ -1,0 +1,35 @@
+[
+  {
+    "name": "PredikertGenerellBiotop",
+    "description": "Predikert fordeling av generelle marine biotoper i Mareano-områder kartlagt med video fram til 2019. Datasettet er et rutenett (raster). Hver rute har én verdi.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "rutenett",
+        "type": "Rutenett",
+        "description": "Rutenettet (rasteret) med cellestørrelse og utstrekning. Cellestørrelse må fylles inn.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "biotopkode",
+        "type": "Integer",
+        "description": "Kode for biotopen i ruta. Kodelisten må fylles inn fra tegnforklaringen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "modellversjon",
+        "type": "CharacterString",
+        "description": "Hvilken modellkjøring eller versjon rutenettet kommer fra.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]

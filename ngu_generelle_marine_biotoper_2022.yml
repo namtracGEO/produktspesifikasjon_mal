@@ -2,3 +2,8 @@ metadataId: 6121ce08-156f-480a-a6e4-d1f664d6ab00
 output_directory: produktspesifikasjon/ngu
 product_slug: generelle-marine-biotoper-2022
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/generelle-marine-biotoper-2022/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

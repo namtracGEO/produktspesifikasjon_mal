@@ -2,3 +2,8 @@ metadataId: 217ebaa7-c575-4a01-a251-afea41d96415
 output_directory: produktspesifikasjon/ngu
 product_slug: relativ-bunnhardhet-konfidensielle-data
 updated: '2026-12-16'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/relativ-bunnhardhet-konfidensielle-data/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'
