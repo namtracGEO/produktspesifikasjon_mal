@@ -24,3 +24,8 @@ updated: 2026-03-18
 #     include_only_features:
 #       - Undersoekelsesrett
 #       - Utvinningsrett
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/vannstandsdata/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'
