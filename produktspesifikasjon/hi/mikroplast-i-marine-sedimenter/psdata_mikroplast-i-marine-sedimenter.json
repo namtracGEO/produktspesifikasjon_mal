@@ -1,0 +1,232 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Mikroplast i marine sedimenter",
+  "format": "text/html",
+  "date": {
+    "creation": "2020-04-17",
+    "revision": "2026-11-03"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Stepan Boitsov",
+    "organizationName": "Havforskningsinstituttet",
+    "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+    "electronicMailAddress": "stepan.boitsov@hi.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Mikroplast i marine sedimenter",
+    "abstract": "Mikroplast er små biter av alle typer plast som er mindre enn 5mm lange. Datasettet består av resultater av analyser av det øverste laget (0-2 cm) bunnsedimenter i norske hav og kystområder, som viser mengden av mikroplastpartikler i overflate-sedimenter. \n\nI datasettet oppgies analyseresultater for følgende målinger:  \nMikroplastpartikler ≥45µm, antall per/kg\nMikroplastpartikler ≥20µm, antall per/kg (kun analysert fra og med 2022)\n\nMikroplast målt i antall partikler i 1kg sediment tørrvekt\nKonsentrasjon av styren-butadiengummi (SBR) per 1kg sediment tørrvekt (kun analysert for 2022)",
+    "purpose": {
+      "summary": "Formålet med datasettet er å vise hvor det finnes forurensing av mikroplast i marine sedimenter. Dette i sin tur kan si noe om kilder, transport og akkumulasjonsområder for mikroplast, og hvor marine organismer er mest truet av mikroplast.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Mikroplast er vanlig i vår verden i dag. Det forårsaker forurensning ved å gå inn i naturlige økosystemer fra en rekke kilder, inkludert kosmetikk, klær, matemballasje og industrielle prosesser. Plast brytes ned sakte (ofte over hundrevis til tusenvis av år), og derfor har mikroplast stor sannsynlighet for inntak, innlemmelse i og akkumulering i kroppen og vevet til mange organismer. De giftige kjemikaliene som kommer fra både havet og avrenningen kan også akkumulere opp i næringskjeden. Derfor er det viktig å kartlegge og overvåke mikroplast både i havet og terrestriske økosystemer, for å lære om utbredelse, kilder, atferd etc., og finne måter å redusere mikroplastforurensningen på."
+      }
+    },
+    "topicCategory": [
+      "Miljødata"
+    ],
+    "spatialRepresentationType": "Teksttabell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 1
+      }
+    },
+    "supplementalInformation": "Datafilen er utstyrt med lenker til relevante geokjemirapporter for mer detaljert info om kartleggingen av uorganiske miljøgifter i forskjellige havområder.\nKildedataene brukt i dette datasettet ligger publisert og tilgjengelig i Marchem - marin sedimentdatabase for norske farvann: https://marchem-editor.hi.no/",
+    "uniqueId": "https://data.geonorge.no/sosi/forurensning/mikroplast_marine_sedimenter",
+    "keyword": [
+      "havbunn",
+      "sediment",
+      "marin",
+      "kyst",
+      "fjord",
+      "forurensning",
+      "mikroplast",
+      "geokjemi",
+      "miljø",
+      "Menneskers helse og sikkerhet",
+      "Havområder",
+      "Norge digitalt",
+      "Mareano",
+      "NGU"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Stepan Boitsov",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "stepan.boitsov@hi.no",
+        "role": "owner"
+      },
+      {
+        "individualName": "datahjelp",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "datahjelp@hi.no",
+        "role": "pointOfContact"
+      },
+      {
+        "individualName": "Konstanze Haubner",
+        "organizationName": "Havforskningsinstituttet",
+        "electronicMailAddress": "konstanze.haubner@hi.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Etter behov",
+    "extent": {
+      "geographicDescription": [
+        "Norskekysten",
+        "Norskehavet",
+        "Barentshavet",
+        "Nordsjøen",
+        "Skagerrak"
+      ]
+    },
+    "date": {
+      "creation": "2020-04-17",
+      "publication": "2020-04-17",
+      "revision": "2026-11-03"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:4326",
+        "name": "WGS84 Geografisk"
+      },
+      {
+        "code": "EPSG:4326",
+        "name": "WGS84 Geografisk"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "75"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Etter behov",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Sedimentprøver for geokjemiske og mikroplastanalyser er samlet inn på tokt i regi av MAREANO-programmet i havområdene og langs kysten i flere forskjellige prosjekter.  Multicorer, og unntaksvig også boksprøvetaker og grabb, er brukt til prøvetaking. Mikroplast er analysert av Universitet i Ghent, Norges geotekniske institutt (NGI), Norges institutt for vannforskning (NIVA), NORCE og Havforskningsinstituttet (HI). Resultater av alle miljøgeokjemiske undersøkelser er samlet i en felles database sammen med organiske stoffer fra Havforskningsintituttet (HI). For mer info om analysemetodikken se geokjemirapporter og vedlegg om mikroplastanalyser fra NGU og HI."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/tegneregler/mikroplast-i-marine-sedimenter"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Egen nedlastningsside",
+          "deliveryService": {
+            "serviceEndpoint": "https://marchem-editor.hi.no/",
+            "serviceProperty": {
+              "type": "Egen nedlastningsside",
+              "value": "WWW:DOWNLOAD-1.0-http--download"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "CSV"
+          },
+          {
+            "formatName": "Microsoft Excel"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-11-06",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Havforskningsinstituttet",
+      "individualName": "datahjelp",
+      "logo": "https://register.geonorge.no/data/organizations/971349077_hi_liten.png",
+      "electronicMailAddress": "datahjelp@hi.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "f81a2152-7f1a-44f4-9814-37d05211cb6a",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/f81a2152-7f1a-44f4-9814-37d05211cb6a"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.mareano.no/tema/forurenset_havbunn"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/produktark/mikroplast-i-marine-sedimenter"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.mareano.no/tema/forurenset_havbunn"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 7,
+    "om_produktet": 133,
+    "formaal": 38,
+    "bruksomraade": 105,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 6,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 87,
+    "vedlikehold": 4,
+    "presentasjon": 2,
+    "leveranse": 10,
+    "metadata": 13,
+    "tilleggsinformasjon": 44,
+    "datamodell": 96
+  },
+  "specificationContact": "Havforskningsinstituttet, [stepan.boitsov@hi.no](mailto:stepan.boitsov@hi.no)"
+}
