@@ -30,12 +30,27 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class Sedimentasjonsrate <<featureType>> {
     + rutenett [1] : Rutenett
     + sedimentasjonsrate [1] : Real
     + usikkerhet [1] : Real
     + modellversjon [0..1] : CharacterString
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- Sedimentasjonsrate
 
 @enduml
