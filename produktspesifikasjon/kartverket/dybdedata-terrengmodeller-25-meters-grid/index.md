@@ -1,6 +1,6 @@
 ---
 title: "Dybdedata - terrengmodeller 25 meters grid"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -21,7 +21,7 @@ Norge, Nord-Norge, kystnær, hav, sjødata, Barentshavet, Norskehavet
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 17.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)
 
@@ -152,7 +152,7 @@ Dybdedata modelleres og sammenstilles til terrengmodeller, i celler på størrel
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 17.12.2026
+**Metadatadato**: 18.12.2026
 
 **språk**: nor
 
