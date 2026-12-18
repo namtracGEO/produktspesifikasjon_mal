@@ -300,7 +300,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-16",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -337,7 +337,7 @@
     "leveranse": 43,
     "metadata": 14,
     "tilleggsinformasjon": 8,
-    "datamodell": 105
+    "datamodell": 435
   },
   "specificationContact": "Havforskningsinstituttet, [paal.mortensen@hi.no](mailto:paal.mortensen@hi.no)"
 }
