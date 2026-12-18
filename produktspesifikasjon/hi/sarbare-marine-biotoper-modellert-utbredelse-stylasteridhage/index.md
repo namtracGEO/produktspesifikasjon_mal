@@ -1,6 +1,6 @@
 ---
 title: "Sårbare marine biotoper – modellert utbredelse Stylasteridhage"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Havforskningsinstituttet"
 logo: "https://register.geonorge.no/data/organizations/971349077_hi_liten.png"
 ---
@@ -27,7 +27,7 @@ Barentshavet, Norskehavet, Nordsjøen, Skagerrak
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 16.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)
 
@@ -137,7 +137,7 @@ Validation uses both internal and external approaches. Internal validation repor
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 16.12.2026
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 
