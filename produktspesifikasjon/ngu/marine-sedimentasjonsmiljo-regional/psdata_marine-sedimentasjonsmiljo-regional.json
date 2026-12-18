@@ -325,7 +325,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-17",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Norges geologiske undersøkelse",
@@ -370,7 +370,7 @@
     "leveranse": 48,
     "metadata": 18,
     "tilleggsinformasjon": 25,
-    "datamodell": 73
+    "datamodell": 403
   },
   "specificationContact": "Norges geologiske undersøkelse, [Daniel.Wiberg@ngu.no](mailto:Daniel.Wiberg@ngu.no)"
 }
