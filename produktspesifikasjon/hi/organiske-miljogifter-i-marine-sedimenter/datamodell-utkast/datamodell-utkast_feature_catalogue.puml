@@ -30,10 +30,15 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class Sedimentanalyse <<featureType>> {
-    + posisjon [1] : Punkt
-    + identifikasjon [1] : CharacterString
-    + datafangstdato [0..1] : Date
+    + posisjon [1] : GM_Point
     + tokt [0..1] : CharacterString
     + prøvenummer [1] : CharacterString
     + dybdeIKjerne [0..1] : Real
@@ -42,6 +47,14 @@ package "Objekttyper" {
     + enhet [1] : CharacterString
     + analysemetode [0..1] : CharacterString
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- Sedimentanalyse
 
 @enduml
