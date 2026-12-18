@@ -1,6 +1,6 @@
 ---
 title: "Marine sedimentasjonsmiljø, detaljert"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Norges geologiske undersøkelse"
 logo: "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png"
 ---
@@ -33,7 +33,7 @@ Norge, Norskekysten, Kongsfjorden, Rijpfjorden, Ålesund og Giske, Stavanger
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 17.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Norges geologiske undersøkelse, [Sigrid.Elvenes@ngu.no](mailto:Sigrid.Elvenes@ngu.no)
 
@@ -168,7 +168,7 @@ Sedimentasjonsmiljø er tolket og digitalisert av NGU. Grunnlaget for tolkninger
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 15.12.2026
+**Metadatadato**: 18.12.2026
 
 **språk**: nor
 
