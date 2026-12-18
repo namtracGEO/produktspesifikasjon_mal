@@ -30,14 +30,27 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class Bunnsediment <<featureType>> {
-    + område [1] : Flate
-    + identifikasjon [1] : CharacterString
-    + datafangstdato [0..1] : Date
+    + område [1] : GM_Surface
     + tokt [0..1] : CharacterString
     + dannelse [1] : CharacterString
     + målestokk [1] : CharacterString
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- Bunnsediment
 
 @enduml
