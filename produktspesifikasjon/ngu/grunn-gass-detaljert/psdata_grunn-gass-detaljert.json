@@ -302,7 +302,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-17",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Norges geologiske undersøkelse",
@@ -343,7 +343,7 @@
     "leveranse": 41,
     "metadata": 18,
     "tilleggsinformasjon": 27,
-    "datamodell": 88
+    "datamodell": 418
   },
   "specificationContact": "Norges geologiske undersøkelse, [shyam.chand@ngu.no](mailto:shyam.chand@ngu.no)"
 }
