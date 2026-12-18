@@ -559,7 +559,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-15",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Norges geologiske undersøkelse",
@@ -603,7 +603,7 @@
     "leveranse": 278,
     "metadata": 15,
     "tilleggsinformasjon": 15,
-    "datamodell": 80
+    "datamodell": 427
   },
   "specificationContact": "Norges geologiske undersøkelse, [markus.diesing@ngu.no](mailto:markus.diesing@ngu.no)"
 }
