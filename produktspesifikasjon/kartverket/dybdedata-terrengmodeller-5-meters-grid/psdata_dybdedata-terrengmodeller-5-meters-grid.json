@@ -314,7 +314,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-17",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Kartverket",
@@ -358,7 +358,7 @@
     "leveranse": 55,
     "metadata": 12,
     "tilleggsinformasjon": 118,
-    "datamodell": 85
+    "datamodell": 432
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
