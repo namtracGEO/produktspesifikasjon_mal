@@ -1238,7 +1238,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-16",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -1279,7 +1279,7 @@
     "leveranse": 340,
     "metadata": 13,
     "tilleggsinformasjon": 4,
-    "datamodell": 78
+    "datamodell": 425
   },
   "specificationContact": "Havforskningsinstituttet, [genoveva.gonzalez-mirelis@hi.no](mailto:genoveva.gonzalez-mirelis@hi.no)"
 }
