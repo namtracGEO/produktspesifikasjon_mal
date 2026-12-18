@@ -308,7 +308,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-17",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Norges geologiske undersøkelse",
@@ -349,7 +349,7 @@
     "leveranse": 52,
     "metadata": 17,
     "tilleggsinformasjon": 31,
-    "datamodell": 77
+    "datamodell": 407
   },
   "specificationContact": "Norges geologiske undersøkelse, [Terje.Thorsnes@ngu.no](mailto:Terje.Thorsnes@ngu.no)"
 }
