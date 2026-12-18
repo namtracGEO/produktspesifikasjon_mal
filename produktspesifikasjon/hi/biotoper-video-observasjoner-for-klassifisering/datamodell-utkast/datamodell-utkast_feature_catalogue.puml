@@ -30,13 +30,28 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class VideoobservasjonBiotop <<featureType>> {
-    + posisjon [1] : Punkt
+    + posisjon [1] : GM_Point
     + videolinje [1] : CharacterString
     + biotop [1] : CharacterString
     + dybde [0..1] : Integer
     + toktnummer [0..1] : CharacterString
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- VideoobservasjonBiotop
 
 @enduml
