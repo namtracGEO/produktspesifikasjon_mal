@@ -278,7 +278,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-15",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Norges geologiske undersøkelse",
@@ -323,7 +323,7 @@
     "leveranse": 47,
     "metadata": 18,
     "tilleggsinformasjon": 48,
-    "datamodell": 76
+    "datamodell": 423
   },
   "specificationContact": "Norges geologiske undersøkelse, [Margaret.Dolan@ngu.no](mailto:Margaret.Dolan@ngu.no)"
 }
