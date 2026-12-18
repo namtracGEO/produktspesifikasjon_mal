@@ -268,7 +268,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-16",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -313,7 +313,7 @@
     "leveranse": 43,
     "metadata": 13,
     "tilleggsinformasjon": 436,
-    "datamodell": 73
+    "datamodell": 420
   },
   "specificationContact": "Havforskningsinstituttet, [mona.maria.fuhrmann@hi.no](mailto:mona.maria.fuhrmann@hi.no)"
 }
