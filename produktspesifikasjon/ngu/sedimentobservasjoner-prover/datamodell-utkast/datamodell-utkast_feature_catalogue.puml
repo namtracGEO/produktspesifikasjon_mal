@@ -30,8 +30,15 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class "Sedimentprøve" as Sedimentpr_ve <<featureType>> {
-    + posisjon [1] : Punkt
+    + posisjon [1] : GM_Point
     + prøvenummer [1] : CharacterString
     + redskap [1] : CharacterString
     + tokt [0..1] : CharacterString
@@ -41,6 +48,14 @@ package "Objekttyper" {
     + institusjon [0..1] : CharacterString
     + bunntype [0..1] : CharacterString
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- Sedimentpr_ve
 
 @enduml
