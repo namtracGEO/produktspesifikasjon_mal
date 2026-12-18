@@ -275,7 +275,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-17",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -316,7 +316,7 @@
     "leveranse": 34,
     "metadata": 14,
     "tilleggsinformasjon": 4,
-    "datamodell": 106
+    "datamodell": 436
   },
   "specificationContact": "Havforskningsinstituttet, [kjell.bakkeplass@hi.no](mailto:kjell.bakkeplass@hi.no)"
 }
