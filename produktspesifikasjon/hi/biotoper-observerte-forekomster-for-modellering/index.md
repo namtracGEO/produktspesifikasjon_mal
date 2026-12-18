@@ -1,6 +1,6 @@
 ---
 title: "Biotoper, observerte forekomster for modellering"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Havforskningsinstituttet"
 logo: "https://register.geonorge.no/data/organizations/971349077_hi_liten.png"
 ---
@@ -29,7 +29,7 @@ Norske havområder.
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 16.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Havforskningsinstituttet, [rebecca.ross@hi.no](mailto:rebecca.ross@hi.no)
 
@@ -141,7 +141,7 @@ Datasettet viser observasjoner av generelle biotoper fra videorigg i de områder
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 16.12.2026
+**Metadatadato**: 18.12.2026
 
 **språk**: nor
 

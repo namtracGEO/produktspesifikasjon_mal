@@ -304,7 +304,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-16",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -345,7 +345,7 @@
     "leveranse": 63,
     "metadata": 13,
     "tilleggsinformasjon": 4,
-    "datamodell": 201
+    "datamodell": 554
   },
   "specificationContact": "Havforskningsinstituttet, [rebecca.ross@hi.no](mailto:rebecca.ross@hi.no)"
 }

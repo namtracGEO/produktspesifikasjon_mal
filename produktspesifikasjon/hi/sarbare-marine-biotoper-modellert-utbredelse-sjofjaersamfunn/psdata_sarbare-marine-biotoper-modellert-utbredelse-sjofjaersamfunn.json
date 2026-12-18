@@ -174,7 +174,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-16",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -219,7 +219,7 @@
     "leveranse": 15,
     "metadata": 13,
     "tilleggsinformasjon": 19,
-    "datamodell": 97
+    "datamodell": 444
   },
   "specificationContact": "Havforskningsinstituttet, [datahjelp@hi.no](mailto:datahjelp@hi.no)"
 }

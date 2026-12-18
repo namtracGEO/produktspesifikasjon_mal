@@ -30,15 +30,30 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class ObservertBiotop <<featureType>> {
-    + posisjon [1] : Punkt
-    + SampID [1] : CharacterString
-    + Biotope [1] : CharacterString
-    + Description [0..1] : CharacterString
-    + Longitude [1] : Real
-    + Latitude [1] : Real
-    + Depth [1] : Integer
+    + posisjon [1] : GM_Point
+    + sampID [1] : CharacterString
+    + biotope [1] : CharacterString
+    + description [0..1] : CharacterString
+    + longitude [1] : Real
+    + latitude [1] : Real
+    + depth [1] : Integer
+  }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
   }
 }
+
+  Fellesegenskaper <|-- ObservertBiotop
 
 @enduml

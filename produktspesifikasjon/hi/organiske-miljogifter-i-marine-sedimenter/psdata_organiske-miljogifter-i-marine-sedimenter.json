@@ -805,7 +805,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-16",
+    "metadataDate": "2026-12-17",
     "language": "nor",
     "contact": {
       "organizationName": "Havforskningsinstituttet",
@@ -850,7 +850,7 @@
     "leveranse": 517,
     "metadata": 14,
     "tilleggsinformasjon": 6,
-    "datamodell": 98
+    "datamodell": 428
   },
   "specificationContact": "Havforskningsinstituttet, [stepan.boitsov@hi.no](mailto:stepan.boitsov@hi.no)"
 }

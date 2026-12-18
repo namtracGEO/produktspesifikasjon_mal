@@ -30,17 +30,32 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class "TiPåToppStasjon" as TiP_ToppStasjon <<featureType>> {
-    + posisjon [1] : Punkt
+    + posisjon [1] : GM_Point
     + cruise_no [1] : Integer
     + refstation [1] : Integer
-    + Latitude [1] : Real
-    + Longitude [1] : Real
-    + POINT_X [1] : Real
-    + POINT_Y [1] : Real
+    + latitude [1] : Real
+    + longitude [1] : Real
+    + pointX [1] : Real
+    + pointY [1] : Real
     + redskap [0..1] : CharacterString
     + faktaark [0..1] : URI
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- TiP_ToppStasjon
 
 @enduml

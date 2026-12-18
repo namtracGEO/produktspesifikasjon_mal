@@ -1,6 +1,6 @@
 ---
 title: "Generelle marine biotoper (raster)"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Norges geologiske undersøkelse"
 logo: "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png"
 ---
@@ -33,7 +33,7 @@ Nordsjøen, Norskehavet, Barentshavet
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 16.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Norges geologiske undersøkelse, [Margaret.Dolan@ngu.no](mailto:Margaret.Dolan@ngu.no)
 

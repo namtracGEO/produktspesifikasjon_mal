@@ -1,6 +1,6 @@
 ---
 title: "Hornkoraller"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Havforskningsinstituttet"
 logo: "https://register.geonorge.no/data/organizations/971349077_hi_liten.png"
 ---
@@ -28,7 +28,7 @@ Norske havområder
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 17.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Havforskningsinstituttet, [paal.mortensen@hi.no](mailto:paal.mortensen@hi.no)
 
@@ -150,7 +150,7 @@ Datasettet oppdateres fortløpende og minst en gang i året. Datasettet er vist 
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 16.12.2026
+**Metadatadato**: 17.12.2026
 
 **språk**: nor
 

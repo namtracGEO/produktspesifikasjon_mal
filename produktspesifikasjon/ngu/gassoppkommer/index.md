@@ -1,6 +1,6 @@
 ---
 title: "Gassoppkommer"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Norges geologiske undersøkelse"
 logo: "https://register.geonorge.no/data/organizations/970188290_NGU_hovedlogo_svart.svg thumbnail.png"
 ---
@@ -26,7 +26,7 @@ Barentshavet, Norskehavet
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 17.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Norges geologiske undersøkelse, [Terje.Thorsnes@ngu.no](mailto:Terje.Thorsnes@ngu.no)
 
@@ -150,7 +150,7 @@ Flerstråleekkolodd-data ble brukt for å registrere akustiske anomalier (gass-s
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 17.12.2026
+**Metadatadato**: 18.12.2026
 
 **språk**: nor
 

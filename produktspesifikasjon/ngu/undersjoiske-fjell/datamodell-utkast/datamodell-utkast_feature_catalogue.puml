@@ -30,8 +30,15 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class Fjelltopp <<featureType>> {
-    + posisjon [1] : Punkt
+    + posisjon [1] : GM_Point
     + fjellID [1] : CharacterString
     + høyde [1] : Real
     + dybde [1] : Real
@@ -40,11 +47,20 @@ package "Objekttyper" {
   }
 
   class "UndersjøiskFjell" as Undersj_iskFjell <<featureType>> {
-    + område [1] : Flate
+    + område [1] : GM_Surface
     + fjellID [1] : CharacterString
     + areal [0..1] : Real
     + form [0..1] : CharacterString
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- Fjelltopp
+  Fellesegenskaper <|-- Undersj_iskFjell
 
 @enduml

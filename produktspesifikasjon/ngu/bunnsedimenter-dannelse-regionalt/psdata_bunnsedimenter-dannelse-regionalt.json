@@ -330,7 +330,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-15",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Norges geologiske undersøkelse",
@@ -375,7 +375,7 @@
     "leveranse": 38,
     "metadata": 18,
     "tilleggsinformasjon": 35,
-    "datamodell": 87
+    "datamodell": 417
   },
   "specificationContact": "Norges geologiske undersøkelse, [Reidulv.Boe@ngu.no](mailto:Reidulv.Boe@ngu.no)"
 }
