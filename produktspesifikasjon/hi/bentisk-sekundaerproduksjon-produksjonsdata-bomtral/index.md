@@ -1,6 +1,6 @@
 ---
 title: "Bentisk sekundærproduksjon (produksjonsdata) bomtrål"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Havforskningsinstituttet"
 logo: "https://register.geonorge.no/data/organizations/971349077_hi_liten.png"
 ---
@@ -23,7 +23,7 @@ Norske havområder
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
 > **Opprettet dato:** 17.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Havforskningsinstituttet, [mona.maria.fuhrmann@hi.no](mailto:mona.maria.fuhrmann@hi.no)
 
