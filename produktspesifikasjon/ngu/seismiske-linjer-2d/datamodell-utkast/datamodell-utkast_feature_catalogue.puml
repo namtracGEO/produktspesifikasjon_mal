@@ -30,8 +30,15 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class SeismiskLinje <<featureType>> {
-    + senterlinje [1] : Kurve
+    + senterlinje [1] : GM_Curve
     + linjenavn [1] : CharacterString
     + tokt [0..1] : CharacterString
     + år [0..1] : Integer
@@ -39,6 +46,14 @@ package "Objekttyper" {
     + institusjon [0..1] : CharacterString
     + digitalt [0..1] : Boolean
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- SeismiskLinje
 
 @enduml
