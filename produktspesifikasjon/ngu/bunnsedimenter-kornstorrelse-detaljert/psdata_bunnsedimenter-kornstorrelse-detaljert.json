@@ -398,7 +398,7 @@
   "metadataSection": {
     "metadataStandard": "ISO19115",
     "metadataStandardVersion": "2003",
-    "metadataDate": "2026-12-15",
+    "metadataDate": "2026-12-18",
     "language": "nor",
     "contact": {
       "organizationName": "Norges geologiske undersøkelse",
@@ -443,7 +443,7 @@
     "leveranse": 64,
     "metadata": 18,
     "tilleggsinformasjon": 87,
-    "datamodell": 86
+    "datamodell": 416
   },
   "specificationContact": "Norges geologiske undersøkelse, [Sigrid.Elvenes@ngu.no](mailto:Sigrid.Elvenes@ngu.no)"
 }
